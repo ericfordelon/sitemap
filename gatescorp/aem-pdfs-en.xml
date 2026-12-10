@@ -11,6 +11,7 @@
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -24,6 +25,7 @@
       <gc_region><![CDATA[North America|South America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[7369-000000-000003|7480-000000-000004|74807006|7803-000000-000426|7815-000000-000000|8555-000000-000000|85550087|8576-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -97,6 +99,7 @@
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_region><![CDATA[Asia Pacific]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[7401-110000-000008]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -142,6 +145,7 @@
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_region><![CDATA[Asia Pacific]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[7369-000000-000003|7803-000000-000426|7815-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -157,6 +161,7 @@
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_region><![CDATA[Asia Pacific]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[3245-000000-000000|3245-000000-000002|4177-000000-000000|7369-000000-000003|7803-000000-000426]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -172,6 +177,7 @@
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_region><![CDATA[Asia Pacific]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[7401-000000-000000|7420-000000-000003|7420-000000-000004|7420-000000-000006|7814-000000-000000|9421-000000-000000|942111250|9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -201,6 +207,7 @@
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_region><![CDATA[Asia Pacific]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -216,6 +223,7 @@
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_region><![CDATA[Asia Pacific]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -291,6 +299,7 @@
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_region><![CDATA[Asia Pacific]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[9421-000000-000000|942111250|9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -351,6 +360,7 @@
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_region><![CDATA[Asia Pacific]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[9002-000000-000000|9186-000000-000000|91880080|919002120|92015112|9332-000000-000000|93320265|93326265|94141120|9421-000000-000000|942610630|9516-000000-000000|9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -366,6 +376,7 @@
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_region><![CDATA[Asia Pacific]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[7703-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -378,6 +389,7 @@
       <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -390,6 +402,7 @@
       <gc_region><![CDATA[North America|South America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[9999-000000-000002]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -482,6 +495,7 @@
       <gc_product_family><![CDATA[Fluid Power|Power Transmission]]></gc_product_family>
       <gc_segment><![CDATA[First Fit (OE)|Replacement]]></gc_segment>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -497,6 +511,7 @@
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_region><![CDATA[North America|South America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -635,6 +650,7 @@
       <gc_region><![CDATA[Europe]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_inferred><![CDATA[market]]></gc_inferred>
+      <gc_related_products><![CDATA[9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -662,6 +678,7 @@
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_region><![CDATA[Europe]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -676,6 +693,7 @@
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_region><![CDATA[North America|South America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -702,6 +720,7 @@
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[3223-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -716,6 +735,7 @@
       <gc_industry><![CDATA[Food & Beverage]]></gc_industry>
       <gc_region><![CDATA[Europe]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -743,6 +763,7 @@
       <gc_segment><![CDATA[First Fit (OE)|Replacement]]></gc_segment>
       <gc_region><![CDATA[Europe]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -810,6 +831,7 @@
       <gc_region><![CDATA[North America|South America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[9808-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -820,6 +842,7 @@
       <gc_content_type><![CDATA[Brochure]]></gc_content_type>
       <gc_region><![CDATA[North America|Asia Pacific|Europe]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[7468-000000-000013|9255-110000-000002|9255-110000-000003|9824-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -832,6 +855,7 @@
       <gc_region><![CDATA[North America|Europe]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_inferred><![CDATA[market]]></gc_inferred>
+      <gc_related_products><![CDATA[7369-000000-000003|7412-000000-000006|7703-000000-000000|7803-000000-000426|7815-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -910,6 +934,7 @@
       <gc_industry><![CDATA[Passenger Vehicles]]></gc_industry>
       <gc_region><![CDATA[Europe]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[7101-000000-000002|7209-000000-000003|7209-000000-000007|7209-110000-000010|720905025|720905035|720905075|720905085|720905095|720905135|720905145|720905155|720905195|720905205|720905215|720905255|720905265|720905275|720905325]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -963,6 +988,7 @@
       <gc_region><![CDATA[North America|Asia Pacific|Europe|South America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -978,6 +1004,7 @@
       <gc_segment><![CDATA[Replacement|First Fit (OE)]]></gc_segment>
       <gc_region><![CDATA[Europe]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[9421-000000-000000|942111250|9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -990,6 +1017,7 @@
       <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -1001,6 +1029,7 @@
       <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_inferred><![CDATA[market]]></gc_inferred>
+      <gc_related_products><![CDATA[7482-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -1029,6 +1058,7 @@
       <gc_industry><![CDATA[Powersports]]></gc_industry>
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[9808-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -1040,6 +1070,7 @@
       <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_inferred><![CDATA[market]]></gc_inferred>
+      <gc_related_products><![CDATA[7884-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -1064,6 +1095,7 @@
       <gc_industry><![CDATA[Other]]></gc_industry>
       <gc_segment><![CDATA[First Fit (OE)]]></gc_segment>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -1280,6 +1312,7 @@
       <gc_segment><![CDATA[First Fit (OE)]]></gc_segment>
       <gc_region><![CDATA[Europe]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -1404,6 +1437,7 @@
       <gc_region><![CDATA[North America|South America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[7100-000000-000037|7101-000000-000002|7101-000000-000003|7101-000000-000004|710150745|710150765|710151015|710151225|710151235|710151245|710151475|710151515|710151595|710151605|710151615|710151775|710151935|71015226|710152265|710152325|7129-000000-000008|7209-000000-000001|7209-000000-000002|7209-000000-000003|7209-000000-000007|7209-000000-000008|7209-000000-000009|7209-110000-000010|720905025|720905035|720905075|720905085|720905095|720905135|720905145|720905155|720905195|720905205|720905325|720907505|720907535|720907565|720907595|720907655|720907695|720907705|720907715|720907725|720932005|720932025|720932055|720932085|720932105|720932125|720933005|720933015|720933025|720933045|720933055|720933065|720934005|720934015|720934045|720934055|720934085|720934095|720934115|720934125|720934155|720934165|720934195|720934215|7231-000000-000007|7231-000000-000018|7301-110000-000000|7336-000000-000002|7347-000000-000078]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -1416,6 +1450,7 @@
       <gc_region><![CDATA[Europe]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_inferred><![CDATA[market]]></gc_inferred>
+      <gc_related_products><![CDATA[7482-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -2094,6 +2129,7 @@
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_region><![CDATA[Asia Pacific]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[7401-000000-000005]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -2411,6 +2447,7 @@
       <gc_description><![CDATA[PowerGrip SB Clamp Installation Instructions]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_inferred><![CDATA[market]]></gc_inferred>
+      <gc_related_products><![CDATA[7405-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -2466,6 +2503,7 @@
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_region><![CDATA[Asia Pacific]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[8595-000000-000000|85950689]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -2481,6 +2519,7 @@
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_region><![CDATA[Asia Pacific]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[7782-000000-000001|7782-000000-000002|77820050|77820428]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -2496,6 +2535,7 @@
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_region><![CDATA[Asia Pacific]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[7782-000000-000001|7782-000000-000002|77820196|77820422]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -2511,6 +2551,7 @@
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_region><![CDATA[Asia Pacific]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[8595-000000-000000|85950681]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -2556,6 +2597,7 @@
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_region><![CDATA[Asia Pacific]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[7782-000000-000001|77820197]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -2571,6 +2613,7 @@
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_region><![CDATA[Asia Pacific]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[77841058|7786-000000-000209]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -2586,6 +2629,7 @@
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_region><![CDATA[Asia Pacific]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[8552-000000-000000|85520001|85520040]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -2601,6 +2645,7 @@
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_region><![CDATA[Asia Pacific]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[8552-000000-000000|85520001|85520040]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -2751,6 +2796,7 @@
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_region><![CDATA[Asia Pacific]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[7782-000000-000001|77820233|778260199|7785-000000-000000|77851071|8595-000000-000000|85950690|85950919]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -2796,6 +2842,7 @@
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_region><![CDATA[Asia Pacific]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[7782-000000-000001|7782-000000-000002|77820253|77824502|7784-000000-000000|77841117]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -2826,6 +2873,7 @@
       <gc_segment><![CDATA[Replacement]]></gc_segment>
       <gc_region><![CDATA[Asia Pacific]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_related_products><![CDATA[7782-000000-000001|778260149|8595-000000-000000|85950834]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -2868,6 +2916,7 @@
       <gc_description><![CDATA[Both 3.0L + 3.2L V-6 engines utilize the same lower idler pulley (T42086) and are included in all kits. The original OE design utilized a fixed lower idler, which is no longer available from Gates. T42086 is the current adjustable lower idler which is intended to aid in setup of the proper timing belt tension.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[7782-000000-000001|77820113|77820114|77820202|7784-000000-000000|7786-000000-000209|77861379|77861486]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -2882,6 +2931,7 @@
       <gc_description><![CDATA[The newly designed Gates timing belt tensioner, part number T43143, differs from the OE in that the Gates pulley does not come pre-tensioned and therefore does not require a securing pin (Fig. 1).]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[7784-000000-000000|77841117]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -2924,6 +2974,7 @@
       <gc_description><![CDATA[Most v-ribbed belts, commonly referred to as serpentine belts, contain two different part numbers. The first one, and the more recognizable one, is the manufacturer’s part number, which is referenced when ordering the part.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[8552-000000-000001|85523473|85523809|8812A99A1]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -2951,6 +3002,7 @@
       <gc_description><![CDATA[Standard industry belt diagnostics call for replacement of a serpentine belt if it shows three cracks in a three inch section. This is a good rule of thumb for Neoprene, but not so good for EPDM.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[7401-110000-000008]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -2977,6 +3029,7 @@
       <gc_region><![CDATA[North America|Europe|Asia Pacific|South America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[9827-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
