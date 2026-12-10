@@ -845,4 +845,44 @@
       <gc_related_products><![CDATA[7715-000000-000001|77183050]]></gc_related_products>
     </coveo:metadata>
   </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/legal/iso-certificates/iso-9001.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[ISO 9001 Certificate (Quality Management)]]></title>
+      <gc_content_type><![CDATA[ISO Certificates]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/legal/iso-certificates/iso-9001.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/legal/iso-certificates/iso-14001.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[ISO 14001 Certificate (Environmental Management)]]></title>
+      <gc_content_type><![CDATA[ISO Certificates]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/legal/iso-certificates/iso-14001.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/legal/iso-certificates/iso-45001.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[ISO 45001 Certificate (Occupational Health and Safety)]]></title>
+      <gc_content_type><![CDATA[ISO Certificates]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/legal/iso-certificates/iso-45001.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/legal/iso-certificates/iso-50001.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[ISO 50001 Certificate (Energy Management)]]></title>
+      <gc_content_type><![CDATA[ISO Certificates]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/legal/iso-certificates/iso-50001.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
 </urlset>
