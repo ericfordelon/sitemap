@@ -10,6 +10,7 @@
       <gc_description><![CDATA[We’re Gates, global leaders in power transmission & fluid power products & services. We power progress in variety of industrial & automotive applications...]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/homepage/end-of-q2-sales-push.jpg]]></gc_thumbnail>
       <gc_related_products><![CDATA[9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
@@ -24,6 +25,7 @@
       <gc_description><![CDATA[Contact your local Gates Automotive Aftermarket Field Sales expert for information, consultations, questions, and general automotive assistance.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/about-us/contact-us/-automotive-aftermarket-field-sales/automotive-aftermarket-map.jpg]]></gc_thumbnail>
     </coveo:metadata>
   </url>
   <url>
@@ -35,6 +37,7 @@
       <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/about-us/contact-us/canadian-sales-representative/canadian-sales-contact-map.jpg]]></gc_thumbnail>
     </coveo:metadata>
   </url>
   <url>
@@ -74,6 +77,7 @@
       <gc_description><![CDATA[Find your regional Gates Fluid Power Representative in North America, with specialized offices located from coast-to-coast and Canada.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/about-us/contact-us/industrial-field-sales/industrial-fp-sales-regions-map-updated.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -102,6 +106,7 @@
       <gc_description><![CDATA[Find and contact your regional Gates Mectrol Representative, with five regional offices located throughout the United States.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/about-us/contact-us/gates-mectrol/mectrol.jpg]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -117,6 +122,7 @@
       <gc_description><![CDATA[Find your regional Gates Power Transmission Representative in North America, with offices located from coast-to-coast and Canada.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/about-us/contact-us/industrial-field-sales/industrial-pt-sales-regions-map-updated.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -192,6 +198,7 @@
       <gc_description><![CDATA[Replace all critical timing belt components with Gates kits. Complete and cost-effective, they ensure worry-free operation and eliminate customer comebacks.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/automotive-and-on-highway-solutions/automotive-kits/automotive-kits-assets.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
       <gc_related_products><![CDATA[7756-110000-000001|7808-000000-000000|8552-000000-000001|9257-000000-000000]]></gc_related_products>
     </coveo:metadata>
@@ -208,6 +215,7 @@
       <gc_description><![CDATA[As the OE on major truck and bus brands – including Mercedes-Benz, DAF, MAN, and Scania – Gates parts can be replaced and used as like-for-like replacements.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/automotive-and-on-highway-solutions/fleetrunner-heavy-duty-range/fleetrunner-assets.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
       <gc_related_products><![CDATA[4261-000000-000001]]></gc_related_products>
     </coveo:metadata>
@@ -224,6 +232,7 @@
       <gc_description><![CDATA[Gates offers a comprehensive range of Micro-V belts, offering advanced drive belt solutions for superior automotive performance and reliability.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/automotive-and-on-highway-solutions/micro-v-belt-drive-systems/lead-gen-peak-performance.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
       <gc_related_products><![CDATA[7803-000000-000426|7808-000000-000000|8552-000000-000001|8555-000000-000000]]></gc_related_products>
     </coveo:metadata>
@@ -238,6 +247,7 @@
       <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/automotive-and-on-highway-solutions/protect-the-ride/web-ptr-tesla.png]]></gc_thumbnail>
       <gc_related_products><![CDATA[4294-000000-000000|7702-000000-000000|7705-000000-000000|7717-110000-000000|7782-000000-000002|7808-000000-000000|7884-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
@@ -252,6 +262,7 @@
       <gc_description><![CDATA[Gates ThermalPro offers expert thermal management solutions for internal combustion, hybrid, and electric vehicles, ensuring high performance and reliability.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/automotive-and-on-highway-solutions/thermalpro-automotive-thermal-management/thermalpro-lead-gen.png]]></gc_thumbnail>
       <gc_related_products><![CDATA[7705-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
@@ -267,6 +278,7 @@
       <gc_description><![CDATA[Gates leads in timing belt technology, delivering durable OE-quality systems for precise engine synchronization in cars, trucks, and high-performance vehicles.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/automotive-and-on-highway-solutions/timing-belt-drive-systems/lead-gen.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
       <gc_related_products><![CDATA[7786-000000-000209|8595-000000-000000|9257-000000-000000]]></gc_related_products>
     </coveo:metadata>
@@ -309,6 +321,7 @@
       <gc_description><![CDATA[Explore Data Center Cooling solutions: From hoses and water pumps small enough to fit in a server rack to belts ready for rooftop units, Gates is ready to help.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/industrial-off-highway-solutions/data-center-cooling-systems/data-center-assets-1.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
       <gc_related_products><![CDATA[4217-110000-000005|9643-000000-000000|9999-000000-000002]]></gc_related_products>
     </coveo:metadata>
@@ -325,6 +338,7 @@
       <gc_description><![CDATA[Learn more about Gates in-CDU data center solutions: From axial flux pumps with the market-leading efficiency to large-ID hoses to transfer fluid to the server rack, Gates is ready to help.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/industrial-and-off-highway/data-centers/data-center-markets-in-cdu-thought-leadership-2.jpg]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
       <gc_related_products><![CDATA[4217-110000-000005]]></gc_related_products>
     </coveo:metadata>
@@ -341,6 +355,7 @@
       <gc_description><![CDATA[Check out Gates in-facility data center solutions: From large-ID hoses and data center pumps to maximize your flow rate and coolant capacity to belt drive components ready to power your ambient cooling systems, Gates is ready to help.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/industrial-and-off-highway/data-centers/data-center-markets-in-facility-thought-leadership-1.jpg]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
       <gc_related_products><![CDATA[4217-110000-000005|9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
@@ -357,6 +372,7 @@
       <gc_description><![CDATA[Explore Gates in-rack data center solutions: From hoses and pumps small enough to fit in a server rack to purpose-built couplings that make rack-level cooling efficient, Gates is ready to help.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/industrial-and-off-highway/data-centers/data-center-markets-in-cdu-thought-leadership-1.jpg]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
       <gc_related_products><![CDATA[9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
@@ -373,6 +389,7 @@
       <gc_description><![CDATA[Unlock the potential of Design Power(TM), a versatile self-service power transmission design tool with multiple applications for seamless design processes.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/industrial-off-highway-solutions/design-power/design-power-tpu-assets-1.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -387,6 +404,7 @@
       <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/industrial-off-highway-solutions/bandless-gates-belts/familybrochure-bandlesssolutions.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
       <gc_related_products><![CDATA[9012-000000-000000|9516-000000-000000|9643-000000-000000|9688-000000-000000]]></gc_related_products>
     </coveo:metadata>
@@ -402,6 +420,7 @@
       <gc_description><![CDATA[Gates offers high-quality hot and cold water cleaning solutions for industrial needs, from food processing to heavy-duty equipment, with versatile and specialized options.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/industrial-off-highway-solutions/industrial-cleaning-products/cleaning-products-assets.png]]></gc_thumbnail>
     </coveo:metadata>
   </url>
   <url>
@@ -416,6 +435,7 @@
       <gc_description><![CDATA[The Gates Industrial Hose Range helps you quickly find the perfect hose for any application, ensuring optimal performance in your operations.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/industrial-off-highway-solutions/industrial-hose-range/hose-range-assets-1.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -431,6 +451,7 @@
       <gc_description><![CDATA[Discover Gates' industrial synchronous belts, engineered for high-torque applications with low maintenance needs, enhanced efficiency, and superior durability.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/industrial-off-highway-solutions/industrial-synchronous-belts/industrial-synchronous-belt-thought-leadership.jpg]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -446,6 +467,7 @@
       <gc_description><![CDATA[Unlock the potential of Design Power(TM), a versatile self-service power transmission design tool with multiple applications for seamless design processes.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/industrial-off-highway-solutions/design-power/design-power-tpu-assets-1.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -461,6 +483,7 @@
       <gc_description><![CDATA[Ensure smooth equipment operation with couplings made for extreme pressures and harsh environments. Designed to resist corrosion, wear, and ensure reliability.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/industrial-off-highway-solutions/megacrimp-and-globalspiral-couplings/megacrimp-assets-1.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -476,6 +499,7 @@
       <gc_description><![CDATA[A family of hydraulic hose and couplings, Gates MegaSys has an advanced solution for any application, offering increased performance under demanding conditions.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/industrial-off-highway-solutions/megasys-premium-hydraulic-hoses/tl-meet-megasys.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -491,6 +515,7 @@
       <gc_description><![CDATA[Gates self-assembly solutions combine our premium hydraulic hoses, crimpers, couplings and tools to help you take your manufacturing business to the next level.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/industrial-off-highway-solutions/self-assembly-hydraulic-crimping-machines/self-assembly-assets-2.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
       <gc_related_products><![CDATA[7480-000000-000005|7480-000000-000014|7480-000000-000015|7481-000000-000003|7481-000000-000004|7482-000000-000035|7484-000000-000008]]></gc_related_products>
     </coveo:metadata>
@@ -507,6 +532,7 @@
       <gc_description><![CDATA[Discover Gates thermoplastic polyurethane belting solutions, designed for strength, flexibility, and precision in power transmission across various industries.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/industrial-off-highway-solutions/thermoplastic-polyurethane-belts/tpu-assets-1.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -521,6 +547,7 @@
       <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/industrial-off-highway-solutions/l4-solutions/timken-belts/timken-thought-leadership.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
       <gc_related_products><![CDATA[9643-000000-000000|9827-000000-000000]]></gc_related_products>
     </coveo:metadata>
@@ -547,6 +574,7 @@
       <gc_description><![CDATA[Take control of your data center coolant flow with Gates® ThermalCool™ Data Center Pumps. Our selection of axial flux motors with dual-mount configurations, multiple materials, and modular, scalable design capabilities work to optimize flow rate and efficiency.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/innovations/data-center-pumps/thermalcool-2100-volute-bracket-mount-pump.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -562,6 +590,7 @@
       <gc_description><![CDATA[Optimize data center cooling with Gates® Data Master™ Cooling Hose Family—engineered for thermal management, energy efficiency and reliability in compact spaces.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/innovations/data-master-data-center-cooling-hose/data-master-assets-1.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
       <gc_related_products><![CDATA[4217-110000-000004]]></gc_related_products>
     </coveo:metadata>
@@ -578,6 +607,7 @@
       <gc_description><![CDATA[With eCrimp you can easily search Gates hoses, get precise crimp specs, and achieve factory-quality results. Perfect for distributors and technicians.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/innovations/ecrimp-hydraulic-crimp-database/ecrimp-assets-1.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -593,6 +623,7 @@
       <gc_description><![CDATA[Boost operational efficiency with Gates GC20 with Gates Cortex Intelligence. Our smart crimper ensures precise settings, real-time updates, and remote support for flawless crimps.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/innovations/gc20-iot-hydraulic-crimper/gc20-assets-2.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -608,6 +639,7 @@
       <gc_description><![CDATA[Take control of your data center coolant flow with Gates® Data Center Pumps. Our selection of axial and radial flux motors, dual-mount configurations, and modular, scalable design capabilities work to optimize flow rate and efficiency.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/industrial-and-off-highway/material-handling-and-logistics/material-handling-and-logistics-innovation-emea-tpu.jpg]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
       <gc_related_products><![CDATA[9890-000000-000000]]></gc_related_products>
     </coveo:metadata>
@@ -624,6 +656,7 @@
       <gc_description><![CDATA[Gates Megasys MXG™ 5K Hydraulic Hose offers unmatched flexibility, reduced weight, and durability for high-pressure hydraulic applications.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/innovations/megasys-mxg-premium-hydraulic-hoses/mxg-5k-asset-1.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -639,6 +672,7 @@
       <gc_description><![CDATA[MXT hydraulic hose is lighter, stronger, and more flexible than conventional hoses, offering unmatched reliability for high-performance machinery and equipment.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/innovations/megasys-mxt-premium-hydraulic-hoses/mxt-assets.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -653,6 +687,7 @@
       <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/innovations/poly-chain-carbon-one/poly-chain-carbon-one-assets-2.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -668,6 +703,7 @@
       <gc_description><![CDATA[Gates PowerGrip™ GT4™ synchronous belts are still leading the market after 50 years with superior performance, better chemical resistance, and higher power.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/innovations/powergrip-gt-4-synchronous-belts/powergrip-assets-1.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -683,6 +719,7 @@
       <gc_description><![CDATA[ProFlex variable pressure hydraulic hose, engineered to meet industry standards, offering excellent performance in applications such as mining and manufacturing]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/innovations/proflex-hydraulic-line/proflex-assets.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -698,6 +735,7 @@
       <gc_description><![CDATA[Revolutionize your power transmission with Gates Quad-Power 4 V-belt. Reduce costs, boost performance, and cut downtime with fewer strands and narrow sheaves.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/innovations/quad-power-4-premium-v-belts/quad-power-4-assets-1.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
       <gc_related_products><![CDATA[9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
@@ -714,6 +752,7 @@
       <gc_description><![CDATA[Gates ThermalPro Electric Water Pumps: engineered for maximum cooling performance, exceptional reliability, improved fuel efficiency, and reduced emissions.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/innovations/thermalpro-electric-water-pumps/ewp-assets-1.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
       <gc_related_products><![CDATA[7705-000000-000000]]></gc_related_products>
     </coveo:metadata>
@@ -730,6 +769,7 @@
       <gc_description><![CDATA[Discover Gates Xtreme V-Force® Mega Banded V-Belt—engineered for extreme durability, superior strength, and high performance in the toughest conditions.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/innovations/xtreme-v-force-mega-banded-v-belt/xtreme v-force mockup.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -756,6 +796,7 @@
       <gc_description><![CDATA[Gates Carbon Drive belt systems are lightweight, durable, low-maintenance solutions for smooth, quiet rides on urban, mountain, and e-bikes.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/urban-mobility-and-powersports-solutions/belt-drive-systems-for-bicycles/belt-drive-bicycle-thought-leadership.png]]></gc_thumbnail>
       <gc_related_products><![CDATA[9255-000000-000001|9511-000000-000000|9926-000000-000000|9927-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
@@ -770,6 +811,7 @@
       <gc_description><![CDATA[Gates G-Force CVT belts offer high-performance drive solutions for ATVs, UTVs, side-by-sides, and snowmobiles, engineered for extreme off-road conditions.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/urban-mobility-and-powersports-solutions/g-force-cvt-belts-for-powersports/g-force-thought-leadership.png]]></gc_thumbnail>
       <gc_related_products><![CDATA[9808-000000-000000|9825-000000-000000|9827-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
@@ -785,6 +827,7 @@
       <gc_description><![CDATA[Gates next-gen synchronous belt drives for motorcycles and scooters offer quiet, durable, and maintenance-free performance for urban mobility and powersports.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/urban-mobility-and-powersports-solutions/synchronous-belt-drives-for-motorcycles/belt-drive-for-motorcycles-thought-leadership.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market]]></gc_inferred>
       <gc_related_products><![CDATA[9255-110000-000002|9255-110000-000003]]></gc_related_products>
     </coveo:metadata>
@@ -799,6 +842,7 @@
       <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/innovations-solutions/industrial-off-highway-solutions/l4-solutions/ultimax-belts/ultimax-snow-thought-leadership.jpg]]></gc_thumbnail>
       <gc_related_products><![CDATA[9827-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
@@ -868,6 +912,7 @@
       <gc_description><![CDATA[Enter your existing chain drive details and get a list of qualified Gates synchronous belt drive options for your industrial drives.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/knowledge-center/calculators/chain-to-belt-conversion-calculator/npi-calculator-c2b-conversion-flyer-na-en.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -912,6 +957,7 @@
       <gc_description><![CDATA[Get installation and retensioning specs for Gates synchronous belts and V-belts in seconds, powered by the Design Power™ calculation engine.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/knowledge-center/calculators/industrial-belt-tension-calculator/npi-calculator-belt-tension-flyer-na-en1.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -942,6 +988,7 @@
       <gc_description><![CDATA[Compare your existing chain drive to a synchronous belt alternative and get a cost savings figure you can take to approval.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/knowledge-center/calculators/synchronous-belt-savings-calculator/npi-calculator-belt-savings-flyer-na-en.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -954,6 +1001,7 @@
       <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/solutions/product-innovations/thermalpro-product-innovation-tile.jpg]]></gc_thumbnail>
     </coveo:metadata>
   </url>
   <url>
@@ -995,6 +1043,7 @@
       <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/knowledge-center/mobile-apps/bicycle-drive-assistant/1327x814.jpg]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -1024,6 +1073,7 @@
       <gc_description><![CDATA[End users & distributors alike can access the most up-to-date crimp specifications for Gates hydraulic and industrial hose products.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/knowledge-center/engineering-applications/ecrimp-database/ecrimp-website-engineering-applications.PNG]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -1039,6 +1089,7 @@
       <gc_description><![CDATA[The Gates® Cadenas® download portal is your online source to easily access 3D-data of the Hydraulic Tube Fittings product portfolio.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/knowledge-center/engineering-applications/gates-3d-cad-library-product-family.jpg]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -1079,6 +1130,7 @@
       <gc_description><![CDATA[We custom-make replacement parts in a variety of bores, styles & materials to fit your applications. Learn more about Made-to-Order Metals at Gates.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/solutions/machineworks/machineworks-sprockets.jpg]]></gc_thumbnail>
     </coveo:metadata>
   </url>
   <url>
@@ -1120,6 +1172,7 @@
       <gc_description><![CDATA[Gates eCrimp™ mobile app enables you to find the most up-to-date crimp specifications quickly and easily from your mobile device.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/knowledge-center/mobile-apps/ecrimp/appapple.jpg]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -1134,6 +1187,7 @@
       <gc_description><![CDATA[This mobile app measures the Gates Carbon Drive™ belt tension on your bicycle or motorcycle sonically.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/knowledge-center/mobile-apps/ecrimp/appapple.jpg]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -1149,6 +1203,7 @@
       <gc_description><![CDATA[Easily search for belt routing diagrams and Gates OE quality aftermarket parts by vehicle category, VIN & keyword with NaviGates mobile app.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/knowledge-center/mobile-apps/ecrimp/appapple.jpg]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -1190,6 +1245,7 @@
       <gc_description><![CDATA[Gates utilizes material science along with process engineering to overcome even the toughest applications. Visit us today to learn more.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/solutions/original-equipment-solutions-and-services/industrial-oe-and-first-fit/industrial-oe-and-first-fit-banner.jpg]]></gc_thumbnail>
     </coveo:metadata>
   </url>
   <url>
@@ -1342,6 +1398,7 @@
       <gc_description><![CDATA[Gates is proud to support the Open Compute Project (OCP), a global community driving open innovation and efficiency across the data center industry. As data centers evolve to meet the demands of AI, high-performance computing, and liquid cooling, Gates delivers advanced thermal management and fluid transfer solutions designed for scalable, high-performance environments. Through our Silver-level partnership with OCP, we are helping shape the future of open, sustainable infrastructure while showcasing our latest innovations at the 2026 OCP Global Summit.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/industrial-and-off-highway/data-centers/data-center-markets-trend-1.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -1760,6 +1817,7 @@
       <gc_description><![CDATA[Gates offers innovative automotive parts for cars, trucks, and buses, ensuring OE quality, advanced performance, and it's committed to sustainability.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/automotive-and-on-highway/trend-1.png]]></gc_thumbnail>
       <gc_related_products><![CDATA[7705-000000-000000|9257-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
@@ -1775,6 +1833,7 @@
       <gc_description><![CDATA[Gates supports the heavy-duty truck industry with reliable, durable, and high-performance OE and aftermarket parts, ensuring your journey never stops.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/automotive-and-on-highway/heavy-duty-truck-and-bus/heavy-duty-trends-1.png]]></gc_thumbnail>
       <gc_related_products><![CDATA[7705-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
@@ -1790,6 +1849,7 @@
       <gc_description><![CDATA[Gates offers high-quality automotive solutions for passenger cars and light commercial vehicles, delivering superior performance and innovation.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/automotive-and-on-highway/passenger-cars-and-light-vehicles/passenger-cars-trend-1.jpg]]></gc_thumbnail>
       <gc_related_products><![CDATA[7705-000000-000000|9257-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
@@ -1805,6 +1865,7 @@
       <gc_description><![CDATA[Gates innovative belts, hoses, and hydraulic solutions for industrial and off-highway applications are designed to boost efficiency and safety across diverse industries.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/industrial-and-off-highway/trend-1.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -1820,6 +1881,7 @@
       <gc_description><![CDATA[Elevate your agriculture operations with Gates expert solutions. Meet growing demands, manage resources, and boost efficiency with our innovative support.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/industrial-and-off-highway/agriculture/agriculture-trends-efficiency.jpg]]></gc_thumbnail>
       <gc_related_products><![CDATA[9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
@@ -1836,6 +1898,7 @@
       <gc_description><![CDATA[Optimize uptime in construction with Gates' durable hydraulic hoses and belt drives, designed to overcome labor, material, and equipment challenges efficiently.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/industrial-and-off-highway/construction/construction-trend1.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -1851,6 +1914,7 @@
       <gc_description><![CDATA[Partner with Gates for smooth, hassle-free products that eliminate messy lubrication and constant adjustments, delivering seamless performance for your clients.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/industrial-and-off-highway/consumer-products/consumer-products-trends-1.jpg]]></gc_thumbnail>
       <gc_related_products><![CDATA[9999-000000-000002]]></gc_related_products>
     </coveo:metadata>
   </url>
@@ -1865,6 +1929,7 @@
       <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/industrial-and-off-highway/data-centers/data-center-markets-trend-1.png]]></gc_thumbnail>
       <gc_related_products><![CDATA[9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
@@ -1892,6 +1957,7 @@
       <gc_description><![CDATA[Experience premium performance with innovative products tailored for food and beverage facilities. Experience unparalleled reliability and efficiency with Gates.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/industrial-and-off-highway/food-and-beverage/trend-hygiene-standards.png]]></gc_thumbnail>
       <gc_related_products><![CDATA[9999-000000-000002]]></gc_related_products>
     </coveo:metadata>
   </url>
@@ -1907,6 +1973,7 @@
       <gc_description><![CDATA[Explore Gates' innovative solutions for forestry, wood, pulp, & paper industries, boosting efficiency, sustainability, and performance with advanced technology.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/industrial-and-off-highway/forestry-wood-pulp-and-paper/forestry-trend-1.jpg]]></gc_thumbnail>
       <gc_related_products><![CDATA[3205-000000-000004]]></gc_related_products>
     </coveo:metadata>
   </url>
@@ -1923,6 +1990,7 @@
       <gc_description><![CDATA[Optimize manufacturing with Gates' automation-ready belt drives, hydraulic solutions, and energy-efficient systems to reduce downtime and operating costs.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/industrial-and-off-highway/general-manufacturing/general-manufacturing-trend1.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -1938,6 +2006,7 @@
       <gc_description><![CDATA[Enhance indoor comfort with Gates HVAC & Automation solutions. Our tailored systems ensure efficiency and dependable performance for offices, hospitals, and more.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/industrial-and-off-highway/hvac-and-building-automation/havc-trend-1.png]]></gc_thumbnail>
       <gc_related_products><![CDATA[4217-110000-000004|9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
@@ -1965,6 +2034,7 @@
       <gc_description><![CDATA[Gates high-performance solutions for machine tools and precision equipment, enhancing efficiency, durability, and precision across industrial applications.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/industrial-and-off-highway/machine-tools-and-precision-equipment/machine-tools-trends-1.jpg]]></gc_thumbnail>
     </coveo:metadata>
   </url>
   <url>
@@ -1980,6 +2050,7 @@
       <gc_description><![CDATA[Enhance supply chain efficiency and overcome evolving challenges with Gates innovative material handling products, made for reliability and optimal performance.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/industrial-and-off-highway/material-handling-and-logistics/material-handling-trends-1.jpg]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
       <gc_related_products><![CDATA[9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
@@ -1996,6 +2067,7 @@
       <gc_description><![CDATA[Discover Gates cutting-edge products built for the tough conditions of the mining industry and learn more about the latest mining innovations and solutions.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/industrial-and-off-highway/mining/mining-trend-1.jpg]]></gc_thumbnail>
     </coveo:metadata>
   </url>
   <url>
@@ -2011,6 +2083,7 @@
       <gc_description><![CDATA[Explore our tailor-made solutions for the Oil & Gas sector and find out about the reliability, durability and quality of Gates industrial and hydraulic hose.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/industrial-and-off-highway/oil-and-gas/oil-gas-trends-1.jpg]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
       <gc_related_products><![CDATA[4110-000000-000000]]></gc_related_products>
     </coveo:metadata>
@@ -2026,6 +2099,7 @@
       <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/industrial-and-off-highway/petrochemical-processing/petrochemical-processing-trends-downtime.png]]></gc_thumbnail>
       <gc_related_products><![CDATA[3220-000000-000001]]></gc_related_products>
     </coveo:metadata>
   </url>
@@ -2041,6 +2115,7 @@
       <gc_description><![CDATA[Optimize your pharmaceutical operations with Gates. Our solutions streamline supply chains, enhance cleanroom performance and boost efficiency across workflows.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/industrial-and-off-highway/pharmaceutical-and-healthcare/pharma-trends-globalization.jpg]]></gc_thumbnail>
       <gc_related_products><![CDATA[3132-000000-000005|9999-000000-000002]]></gc_related_products>
     </coveo:metadata>
   </url>
@@ -2055,6 +2130,7 @@
       <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/industrial-and-off-highway/rental-fleets/rental-trends-digitaltools.jpg]]></gc_thumbnail>
       <gc_related_products><![CDATA[3205-000000-000004|7277-000000-000005|7480-000000-000004|74807006]]></gc_related_products>
     </coveo:metadata>
   </url>
@@ -2070,6 +2146,7 @@
       <gc_description><![CDATA[Gates is revolutionizing urban mobility with advanced Belt Drive systems, offering solutions for bikes, scooters, fitness equipment, and powersport vehicles.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/urban-mobility-and-powersports/urban-mobility-trends-1.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market]]></gc_inferred>
       <gc_related_products><![CDATA[9255-110000-000002|9827-000000-000000]]></gc_related_products>
     </coveo:metadata>
@@ -2086,6 +2163,7 @@
       <gc_description><![CDATA[Gates Belt Drive systems revolutionize cycling by enhancing performance for urban, eBike, and mountain biking.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/urban-mobility-and-powersports/bicycles-and-ebikes/bicycles-trends-1.jpg]]></gc_thumbnail>
       <gc_related_products><![CDATA[9255-000000-000001]]></gc_related_products>
     </coveo:metadata>
   </url>
@@ -2101,6 +2179,7 @@
       <gc_description><![CDATA[Gates Belt Drive systems provide quiet, efficient, and maintenance-free solutions for high-end fitness equipment, ensuring superior performance and durability for home and gym workouts.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/urban-mobility-and-powersports/fitness/fitness-trend-1.png]]></gc_thumbnail>
     </coveo:metadata>
   </url>
   <url>
@@ -2114,6 +2193,7 @@
       <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/urban-mobility-and-powersports/motorcycles-and-scooters/motorcycles-trend1.png]]></gc_thumbnail>
       <gc_related_products><![CDATA[9255-110000-000002|9255-110000-000003]]></gc_related_products>
     </coveo:metadata>
   </url>
@@ -2129,6 +2209,7 @@
       <gc_description><![CDATA[Gates Powersports solutions are built to push performance limits with durable, reliable innovations for extreme trails and tough conditions.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/markets/urban-mobility-and-powersports/powersports/powersports-trend1.png]]></gc_thumbnail>
       <gc_related_products><![CDATA[9827-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
@@ -2153,6 +2234,7 @@
       <gc_description><![CDATA[Enter your location and product criteria to find authorized Gates distributors and representatives near you.]]></gc_description>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/gates/home/about-us/contact-us/where-to-buy/where-to-buy-gatesconnect.png]]></gc_thumbnail>
     </coveo:metadata>
   </url>
 </urlset>
