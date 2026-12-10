@@ -1,377 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:coveo="https://www.coveo.com/en/company/about-us">
   <url>
-    <loc>https://www.gates.com/content/dam/documents-library/flyers/poly-chain-carbon-one-spec-sheet-letter-na-en.pdf</loc>
-    <lastmod>2026-10-28</lastmod>
+    <loc>https://www.gates.com/content/dam/documents-library/application-specs/cheat-sheet-industrialhoserange-us-en.pdf</loc>
     <coveo:metadata>
-      <title><![CDATA[Poly Chain Carbon ONE Spec Sheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <title><![CDATA[Cheat Sheet Industrialhoserange]]></title>
+      <gc_content_type><![CDATA[Application Specs]]></gc_content_type>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/application-specs/cheat-sheet-industrialhoserange-us-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/application-specs/gates-tpu-conveyor-belt-worksheet.pdf</loc>
+    <lastmod>2023-04-05</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[Gates TPU Conveyor Belt Worksheet]]></title>
+      <gc_content_type><![CDATA[Application Specs]]></gc_content_type>
       <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
-      <gc_region><![CDATA[North America]]></gc_region>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/poly-chain-carbon-one-spec-sheet-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-      <gc_related_products><![CDATA[7715-000000-000001|77181022]]></gc_related_products>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/power-back-and-power-curve-sell-sheet-us-en.pdf</loc>
-    <lastmod>2026-10-27</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[Power Back and Power Curve Sell Sheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
-      <gc_region><![CDATA[North America]]></gc_region>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/power-back-and-power-curve-sell-sheet-us-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/flyers/intralogix-lrb-100-spec-sheet-letter-na-en.pdf</loc>
-    <lastmod>2026-09-30</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[Gates IntraLogix LRB-100 Spec Sheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
-      <gc_region><![CDATA[North America]]></gc_region>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/intralogix-lrb-100-spec-sheet-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/flyers/poly-chain-carbon-one-shipping-flyer-letter-na-en.pdf</loc>
-    <lastmod>2026-09-18</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[Poly Chain Carbon ONE Shipping Flyer]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
-      <gc_region><![CDATA[North America]]></gc_region>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/poly-chain-carbon-one-shipping-flyer-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/poly-chain-carbon-one-sell-sheet-letter-na-en.pdf</loc>
-    <lastmod>2026-09-18</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[Poly Chain Carbon ONE Sell Sheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
-      <gc_region><![CDATA[North America]]></gc_region>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/poly-chain-carbon-one-sell-sheet-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/intralogix-lrb-100-sell-sheet-letter-na-en.pdf</loc>
-    <lastmod>2026-09-02</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[Gates IntraLogix LRB-100 Sell Sheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
-      <gc_region><![CDATA[North America]]></gc_region>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/intralogix-lrb-100-sell-sheet-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/flyers/intralogix-lrb-100-shipping-flyer-letter-na-en.pdf</loc>
-    <lastmod>2026-08-28</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[Gates IntraLogix LRB-100 Shipping Flyer]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
-      <gc_region><![CDATA[North America]]></gc_region>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/intralogix-lrb-100-shipping-flyer-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/data-center-pumps-sell-sheet-letter-na-en.pdf</loc>
-    <lastmod>2025-11-07</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[Data Center Pumps Sell Sheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
-      <gc_region><![CDATA[North America]]></gc_region>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/data-center-pumps-sell-sheet-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/flyers/data-centers-couplings-blind-mate-spec-sheet-letter-na-en.pdf</loc>
-    <lastmod>2025-11-18</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[Gates Universal Quick Disconnect Blind Mate (UQDB) Couplings for Data Centers Spec Sheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
-      <gc_region><![CDATA[North America]]></gc_region>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/data-centers-couplings-blind-mate-spec-sheet-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/design-power-modules-bda-sell-sheet-letter-na-en.pdf</loc>
-    <lastmod>2025-06-17</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[Design Power Bicycle Drive Assistant Sell Sheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
-      <gc_region><![CDATA[North America]]></gc_region>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/design-power-modules-bda-sell-sheet-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[product_family]]></gc_inferred>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/flyers/uqd-couplings-spec-sheet-letter-na-en.pdf</loc>
-    <lastmod>2025-06-13</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[Gates Universal Quick Disconnect (UQD) Couplings Spec Sheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
-      <gc_region><![CDATA[North America]]></gc_region>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/uqd-couplings-spec-sheet-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/flyers/design-power-modules-design-iq-flyer-letter-na-en.pdf</loc>
-    <lastmod>2025-05-07</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[Design Power Modules: Design iQ Sell Sheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
-      <gc_region><![CDATA[North America]]></gc_region>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/design-power-modules-design-iq-flyer-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/design-power-modules-tpu-sell-sheet-letter-na-en.pdf</loc>
-    <lastmod>2025-04-11</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[Design Power TPU Sell Sheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
-      <gc_region><![CDATA[North America]]></gc_region>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/design-power-modules-tpu-sell-sheet-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/flyers/design-power-modules-design-flex-pro-flyer-letter-na-en.pdf</loc>
-    <lastmod>2025-05-07</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[Design Power Modules: Design Flex Pro Sell Sheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
-      <gc_region><![CDATA[North America]]></gc_region>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/design-power-modules-design-flex-pro-flyer-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/quad-power-4-v-belt-sell-sheet.pdf</loc>
-    <lastmod>2025-05-07</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[Quad-Power 4 Sell Sheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Automotive & On-Highway|Industrial & Off-Highway]]></gc_market>
       <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/quad-power-4-v-belt-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/application-specs/gates-tpu-conveyor-belt-worksheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-      <gc_related_products><![CDATA[9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/data-master-megaflex-sell-sheet-us-en.pdf</loc>
-    <lastmod>2025-04-30</lastmod>
+    <loc>https://www.gates.com/content/dam/documents-library/application-specs/gates-tpu-linear-positioning-belt-worksheet.pdf</loc>
+    <lastmod>2023-04-05</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Data Master MegaFlex Sell Sheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <title><![CDATA[Gates TPU Linear Positioning Belt Worksheet]]></title>
+      <gc_content_type><![CDATA[Application Specs]]></gc_content_type>
       <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
-      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/data-master-megaflex-sell-sheet-us-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/application-specs/gates-tpu-linear-positioning-belt-worksheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-      <gc_related_products><![CDATA[4217-110000-000005]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/variable-valve-timing-solenoids-and-sprockets-en.pdf</loc>
-    <lastmod>2025-02-07</lastmod>
+    <loc>https://www.gates.com/content/dam/documents-library/application-specs/gatescorporationbeltidchart.pdf</loc>
+    <lastmod>2020-02-14</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Variable Valve Timin Solenoids and Sprockets Sellsheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <title><![CDATA[Belt ID Chart 2018]]></title>
+      <gc_content_type><![CDATA[Application Specs]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
       <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/variable-valve-timing-solenoids-and-sprockets-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/application-specs/gatescorporationbeltidchart.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[7708-000000-000000|77082022|7715-000000-000001|77181022|7758-000000-000001|77580005|7762-000000-000004|77621152|7823-000000-000002|78817003|7882-000000-000003|78821024|8400-000000-000000|84002450|8423-000000-000000|84236823|8912-000000-000000|89133850|9098-000000-000000|9173-000000-000000|917307812|9180-000000-000000|92015080|9232-000000-000002|92320041|9246-000000-000001|92463217|9257-000000-000000|9257-000000-000008|92572303|9270-000000-000004|92740080|9293-000000-000004|92930531|94140800|9516-000000-000000|9579-000000-000002|95790013|9804-000000-000000|98040706]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/data-master-sell-sheet-us-en.pdf</loc>
-    <lastmod>2025-02-24</lastmod>
+    <loc>https://www.gates.com/content/dam/documents-library/brochures/tpu-one-pager-digtial-letter-en.pdf</loc>
     <coveo:metadata>
-      <title><![CDATA[Data Master Cooling Hose Sell Sheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
-      <gc_region><![CDATA[North America]]></gc_region>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/data-master-sell-sheet-us-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-      <gc_related_products><![CDATA[4217-110000-000004]]></gc_related_products>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/gates-us-super-hc-mn-and-tri-power-sell-sheet-en.pdf</loc>
-    <lastmod>2024-12-12</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[Super HC MN and Tri-Power Sell Sheet]]></title>
+      <title><![CDATA[TPU One Pager Digtial]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
       <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
       <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
-      <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/gates-us-super-hc-mn-and-tri-power-sell-sheet-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/brochures/tpu-one-pager-digtial-letter-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-      <gc_related_products><![CDATA[9012-000000-000000]]></gc_related_products>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/npi-pro-flex-sell-sheet-na-en.pdf</loc>
-    <lastmod>2024-10-31</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[ProFlex Sell Sheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
-      <gc_region><![CDATA[North America]]></gc_region>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/npi-pro-flex-sell-sheet-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/micro-v-aramid-sell-sheet.pdf</loc>
-    <lastmod>2024-07-01</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[Gates® Accessory Belt Drive System: Micro-V® Aramid]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/micro-v-aramid-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/turbocharger-steel-tube-kit-sell-sheet.pdf</loc>
-    <lastmod>2024-07-01</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[Gates® Turbocharger Steel Tube Kit]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/turbocharger-steel-tube-kit-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/clean-master-plus-sell-sheet-en.pdf</loc>
-    <lastmod>2024-03-22</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[Clean Master Plus Sell Sheet - EMEA]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/clean-master-plus-sell-sheet-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/operating-manuals/power-crimp-707-manual.pdf</loc>
-    <lastmod>2021-03-11</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[PC 707 Crimper]]></title>
-      <gc_content_type><![CDATA[Operating Manuals]]></gc_content_type>
-      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/operating-manuals/power-crimp-707-manual.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-      <gc_related_products><![CDATA[7259-000000-000061|7259-000000-000063|7259-000000-000075|725900295|725902205|725910155|7480-000000-000015]]></gc_related_products>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/operating-manuals/mobilecrimp420safetyoperatingmanualdigitaldial.pdf</loc>
-    <lastmod>2021-03-09</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[Mobile Crimp 4-20 Manual]]></title>
-      <gc_content_type><![CDATA[Operating Manuals]]></gc_content_type>
-      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/operating-manuals/mobilecrimp420safetyoperatingmanualdigitaldial.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-      <gc_related_products><![CDATA[7252-000000-000033|7252-000000-000067|725288305|725288315|7259-000000-000075|725902165]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -418,343 +111,787 @@
     </coveo:metadata>
   </url>
   <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/electric-heater-control-valve-sell-sheet.pdf</loc>
-    <lastmod>2020-02-25</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[428 3381 Electric Heater Control Valve Sell Sheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/electric-heater-control-valve-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/drivealign-laser-tool-sell-sheet.pdf</loc>
-    <lastmod>2020-02-25</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[428 1873 Drivealign Laser tool Sell Sheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/drivealign-laser-tool-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/gates-heater-hose-assemblies-sell-sheet.pdf</loc>
-    <lastmod>2020-02-25</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[428 3380 Gates Heater Hose Assemblies Sell Sheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/gates-heater-hose-assemblies-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-      <gc_related_products><![CDATA[3266-000000-000000]]></gc_related_products>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/alternator-decoupler-pulley-sell-sheet.pdf</loc>
-    <lastmod>2020-02-25</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[428 1765 Alternator Decoupler Pulley Sell Sheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/alternator-decoupler-pulley-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-      <gc_related_products><![CDATA[7468-000000-000003|7789-000000-000000|77891004|77891009|77891010|77891011|77891012|77891013|77891014|77891015|77891016|77891017|77891018|77891020|77891021|77891022|77891023|77891024|77891025|77891026|77891027|77891028|77891103]]></gc_related_products>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/electric-water-pump-sell-sheet.pdf</loc>
-    <lastmod>2020-02-25</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[428 3294 Electric Water Pump Sell Sheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/electric-water-pump-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/thermostats-and-caps-sell-sheet.pdf</loc>
-    <lastmod>2020-02-25</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[428 3453 Thermostats and Caps Sell Sheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/thermostats-and-caps-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market]]></gc_inferred>
-      <gc_related_products><![CDATA[7412-000000-000004]]></gc_related_products>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/accessory-belt-drive-system-sell-sheet-hardware-kit-91051.pdf</loc>
-    <lastmod>2020-02-25</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[428 3506 Accessory Belt Drive System Sell Sheet Hardware Kit 91051]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/accessory-belt-drive-system-sell-sheet-hardware-kit-91051.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-      <gc_related_products><![CDATA[7008-000000-000002|7008-000000-000007]]></gc_related_products>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/693-goodreasons-changeover-sell-sheet.pdf</loc>
+    <loc>https://www.gates.com/content/dam/documents-library/case-studies/gates-corporation-bottle-rinser-casestudy.pdf</loc>
     <lastmod>2020-02-14</lastmod>
     <coveo:metadata>
-      <title><![CDATA[433 0428 Good Reasons Changeover]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <title><![CDATA[Gates Corporation Bottle Rinser Casestudy 20171108]]></title>
+      <gc_content_type><![CDATA[Case Studies]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
       <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/693-goodreasons-changeover-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/case-studies/gates-corporation-bottle-rinser-casestudy.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[7715-000000-000001|77183050]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/fan-pulley-brackets-sell-sheet.pdf</loc>
-    <lastmod>2020-02-25</lastmod>
+    <loc>https://www.gates.com/content/dam/documents-library/case-studies/gates-corporation-bottling-company-conveyor-casestudy.pdf</loc>
+    <lastmod>2020-02-14</lastmod>
     <coveo:metadata>
-      <title><![CDATA[428 3452 Fan Pulley Brackets Sell Sheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <title><![CDATA[Gates Corporation Bottling Company Conveyor Casestudy 20171108]]></title>
+      <gc_content_type><![CDATA[Case Studies]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
       <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/fan-pulley-brackets-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/case-studies/gates-corporation-bottling-company-conveyor-casestudy.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-      <gc_related_products><![CDATA[7815-000000-000000|78151001|78151002|78151003|78151004|78151005|78151006|78151007|78151008|78151009|78151010|78151011|78151012|78151013|78151014|78151016]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/coolant-outlets-sell-sheet.pdf</loc>
-    <lastmod>2020-02-25</lastmod>
+    <loc>https://www.gates.com/content/dam/documents-library/case-studies/gates-corporation-cane-juice-pump-casestudy.pdf</loc>
+    <lastmod>2020-02-14</lastmod>
     <coveo:metadata>
-      <title><![CDATA[428 3451 Coolant Outlets Sell Sheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/coolant-outlets-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-      <gc_related_products><![CDATA[7412-000000-000000]]></gc_related_products>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/belt-display-sell-sheet-timing-serpentine.pdf</loc>
-    <lastmod>2020-02-25</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[443 0220 Belt Display Sell Sheet Timing Serpentine]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <title><![CDATA[Gates Corporation Cane Juice Pump Case Study 20171108]]></title>
+      <gc_content_type><![CDATA[Case Studies]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
       <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/belt-display-sell-sheet-timing-serpentine.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/case-studies/gates-corporation-cane-juice-pump-casestudy.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[9268-000000-000001|92747315]]></gc_related_products>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/case-studies/gates-corporation-cereal-air-handler-casestudy.pdf</loc>
+    <lastmod>2020-02-14</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[Gates Corporation Cereal Air Handler Case Study 20171108]]></title>
+      <gc_content_type><![CDATA[Case Studies]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/case-studies/gates-corporation-cereal-air-handler-casestudy.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/fan-control-modules-sell-sheet.pdf</loc>
-    <lastmod>2020-02-25</lastmod>
+    <loc>https://www.gates.com/content/dam/documents-library/case-studies/gates-corporation-chemical-dryer-fans-casestudy.pdf</loc>
+    <lastmod>2020-02-14</lastmod>
     <coveo:metadata>
-      <title><![CDATA[428 3306 Fan Control Modules Sell Sheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <title><![CDATA[Gates Corporation Chemical Dryer Fans Case Study 20171108]]></title>
+      <gc_content_type><![CDATA[Case Studies]]></gc_content_type>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/fan-control-modules-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market]]></gc_inferred>
-      <gc_related_products><![CDATA[7912-000000-000000]]></gc_related_products>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/case-studies/gates-corporation-chemical-dryer-fans-casestudy.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[9388-110000-000001|93893053]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/vent-and-emission-hoses-sell-sheet.pdf</loc>
-    <lastmod>2020-02-25</lastmod>
+    <loc>https://www.gates.com/content/dam/documents-library/case-studies/poultry-process-case-study-gb-en.pdf</loc>
     <coveo:metadata>
-      <title><![CDATA[428 1944 Vent and Emission Hoses Sell Sheet]]></title>
-      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <title><![CDATA[Poultry Process Case Study]]></title>
+      <gc_content_type><![CDATA[Case Studies]]></gc_content_type>
+      <gc_region><![CDATA[Europe]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/vent-and-emission-hoses-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/case-studies/poultry-process-case-study-gb-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/flyers/calculator-belt-savings-flyer-letter-na-en.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Calculator Belt Savings Flyer]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/calculator-belt-savings-flyer-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
-    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/428-4036-gates-def-hotline.pdf</loc>
-    <lastmod>2020-02-14</lastmod>
+    <loc>https://www.gates.com/content/dam/documents-library/flyers/calculator-belt-tension-flyer-letter-na-en.pdf</loc>
     <coveo:metadata>
-      <title><![CDATA[428 4036 Gates Def Hotline Sell Sheet]]></title>
+      <title><![CDATA[Calculator Belt Tension Flyer]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
-      <gc_market><![CDATA[Automotive & On-Highway|Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/428-4036-gates-def-hotline.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/calculator-belt-tension-flyer-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
-    <loc>https://www.gates.com/content/dam/documents-library/application-specs/gates-tpu-conveyor-belt-worksheet.pdf</loc>
-    <lastmod>2023-04-05</lastmod>
+    <loc>https://www.gates.com/content/dam/documents-library/flyers/calculator-c2b-conversion-flyer-letter-na-en.pdf</loc>
     <coveo:metadata>
-      <title><![CDATA[Gates TPU Conveyor Belt Worksheet]]></title>
-      <gc_content_type><![CDATA[Application Specs]]></gc_content_type>
+      <title><![CDATA[Calculator C2b Conversion Flyer]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
       <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/application-specs/gates-tpu-conveyor-belt-worksheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/application-specs/gatescorporationbeltidchart.pdf</loc>
-    <lastmod>2020-02-14</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[Belt ID Chart 2018]]></title>
-      <gc_content_type><![CDATA[Application Specs]]></gc_content_type>
-      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/application-specs/gatescorporationbeltidchart.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-      <gc_related_products><![CDATA[7708-000000-000000|77082022|7715-000000-000001|77181022|7758-000000-000001|77580005|7762-000000-000004|77621152|7823-000000-000002|78817003|7882-000000-000003|78821024|8400-000000-000000|84002450|8423-000000-000000|84236823|8912-000000-000000|89133850|9098-000000-000000|9173-000000-000000|917307812|9180-000000-000000|92015080|9232-000000-000002|92320041|9246-000000-000001|92463217|9257-000000-000000|9257-000000-000008|92572303|9270-000000-000004|92740080|9293-000000-000004|92930531|94140800|9516-000000-000000|9579-000000-000002|95790013|9804-000000-000000|98040706]]></gc_related_products>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/application-specs/gates-tpu-linear-positioning-belt-worksheet.pdf</loc>
-    <lastmod>2023-04-05</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[Gates TPU Linear Positioning Belt Worksheet]]></title>
-      <gc_content_type><![CDATA[Application Specs]]></gc_content_type>
-      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/application-specs/gates-tpu-linear-positioning-belt-worksheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/whitepapers/gates-whitepaper-overhung-load-20171109.pdf</loc>
-    <lastmod>2020-02-25</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[Tech Tipgates White Paper Overhung Load]]></title>
-      <gc_content_type><![CDATA[Whitepapers]]></gc_content_type>
-      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/whitepapers/gates-whitepaper-overhung-load-20171109.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/warranty-forms/gates-warranty-claim-form-automotive-aftermarket-parts.pdf</loc>
-    <lastmod>2020-08-19</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[Gates Warranty Claim Form All Other Automotive Aftermarket Parts]]></title>
-      <gc_content_type><![CDATA[Warranty Forms]]></gc_content_type>
-      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/warranty-forms/gates-warranty-claim-form-automotive-aftermarket-parts.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-    </coveo:metadata>
-  </url>
-  <url>
-    <loc>https://www.gates.com/content/dam/documents-library/warranty-forms/gates-automotive-aftermarket-parts-warranty-claims-policies-and-procedures.pdf</loc>
-    <lastmod>2020-08-05</lastmod>
-    <coveo:metadata>
-      <title><![CDATA[Gates Automotive Aftermarket Warranty Policies and Claim Procedures]]></title>
-      <gc_content_type><![CDATA[Warranty Forms]]></gc_content_type>
-      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
-      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
-      <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/warranty-forms/gates-automotive-aftermarket-parts-warranty-claims-policies-and-procedures.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/calculator-c2b-conversion-flyer-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
-    <loc>https://www.gates.com/content/dam/documents-library/whitepapers/draftguard-white-paper.pdf</loc>
-    <lastmod>2020-02-14</lastmod>
+    <loc>https://www.gates.com/content/dam/documents-library/flyers/data-centers-couplings-blind-mate-spec-sheet-letter-na-en.pdf</loc>
+    <lastmod>2025-11-18</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Draftguard White Paper - Solcing Windmill Problems on Belt Ache Fan Systems]]></title>
-      <gc_content_type><![CDATA[Whitepapers]]></gc_content_type>
+      <title><![CDATA[Gates Universal Quick Disconnect Blind Mate (UQDB) Couplings for Data Centers Spec Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
       <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/whitepapers/draftguard-white-paper.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/data-centers-couplings-blind-mate-spec-sheet-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
-    <loc>https://www.gates.com/content/dam/documents-library/operating-manuals/ez-align-green-74203000-operating-instructions.pdf</loc>
-    <lastmod>2020-02-25</lastmod>
+    <loc>https://www.gates.com/content/dam/documents-library/flyers/data-centers-flyer-formed-hose-letter-na-en.pdf</loc>
     <coveo:metadata>
-      <title><![CDATA[EZ Align Green Precision Laser Alignment Operating Instructions]]></title>
-      <gc_content_type><![CDATA[Operating Manuals]]></gc_content_type>
-      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <title><![CDATA[Data Centers Flyer Formed Hose]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/operating-manuals/ez-align-green-74203000-operating-instructions.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/data-centers-flyer-formed-hose-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/flyers/data-centers-pumps-selection-guide-letter-na-en.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Data Centers Pumps Selection Guide]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/data-centers-pumps-selection-guide-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/flyers/data-master-flyer-assemblies-letter-na-en.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Data Master Flyer Assemblies]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/data-master-flyer-assemblies-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/flyers/data-master-megaflex-spec-sheet-letter-na-en.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Data Master Megaflex Spec Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/data-master-megaflex-spec-sheet-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/flyers/design-power-modules-design-flex-pro-flyer-letter-na-en.pdf</loc>
+    <lastmod>2025-05-07</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[Design Power Modules: Design Flex Pro Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/design-power-modules-design-flex-pro-flyer-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
-    <loc>https://www.gates.com/content/dam/documents-library/operating-manuals/megaclean-manual.pdf</loc>
-    <lastmod>2023-06-28</lastmod>
+    <loc>https://www.gates.com/content/dam/documents-library/flyers/design-power-modules-design-iq-flyer-letter-na-en.pdf</loc>
+    <lastmod>2025-05-07</lastmod>
     <coveo:metadata>
-      <title><![CDATA[MegaClean Hose and Tube Cleaning Systems]]></title>
-      <gc_content_type><![CDATA[Operating Manuals]]></gc_content_type>
+      <title><![CDATA[Design Power Modules: Design iQ Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/design-power-modules-design-iq-flyer-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/flyers/intralogix-lrb-100-shipping-flyer-letter-na-en.pdf</loc>
+    <lastmod>2026-08-28</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[Gates IntraLogix LRB-100 Shipping Flyer]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/intralogix-lrb-100-shipping-flyer-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/flyers/intralogix-lrb-100-spec-sheet-letter-na-en.pdf</loc>
+    <lastmod>2026-09-30</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[Gates IntraLogix LRB-100 Spec Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/intralogix-lrb-100-spec-sheet-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/flyers/npi-ewp-flyers-axial-flux-130-350w-digital-a4-emea-en.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Npi Ewp Flyers Axial Flux 130 350w Digital A4 Emea]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_region><![CDATA[Europe]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/npi-ewp-flyers-axial-flux-130-350w-digital-a4-emea-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/flyers/npi-ewp-flyers-axial-flux-400-2kw-digital-a4-emea-en.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Npi Ewp Flyers Axial Flux 400 2kw Digital A4 Emea]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_region><![CDATA[Europe]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/npi-ewp-flyers-axial-flux-400-2kw-digital-a4-emea-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/flyers/npi-ewp-flyers-radial-flux-12-20w-digital-a4-emea-en.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Npi Ewp Flyers Radial Flux 12 20w Digital A4 Emea]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_region><![CDATA[Europe]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/npi-ewp-flyers-radial-flux-12-20w-digital-a4-emea-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/flyers/npi-ewp-flyers-radial-flux-30-120w-digital-a4-emea-en.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Npi Ewp Flyers Radial Flux 30 120w Digital A4 Emea]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_region><![CDATA[Europe]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/npi-ewp-flyers-radial-flux-30-120w-digital-a4-emea-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/flyers/poly-chain-carbon-one-shipping-flyer-letter-na-en.pdf</loc>
+    <lastmod>2026-09-18</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[Poly Chain Carbon ONE Shipping Flyer]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/poly-chain-carbon-one-shipping-flyer-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/flyers/poly-chain-carbon-one-spec-sheet-letter-na-en.pdf</loc>
+    <lastmod>2026-10-28</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[Poly Chain Carbon ONE Spec Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/poly-chain-carbon-one-spec-sheet-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[7715-000000-000001|77181022]]></gc_related_products>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/flyers/thermalcool-data-centers-pumps-selection-guide-letter-na-en.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Thermalcool Data Centers Pumps Selection Guide]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/thermalcool-data-centers-pumps-selection-guide-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/flyers/thermalcool-data-centers-pumps-thermalcool-spec-sheet-2100-letter-na-en.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Thermalcool Data Centers Pumps Thermalcool Spec Sheet 2100]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/thermalcool-data-centers-pumps-thermalcool-spec-sheet-2100-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/flyers/thermalcool-data-centers-pumps-thermalcool-spec-sheet-2100ss-letter-na-en.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Thermalcool Data Centers Pumps Thermalcool Spec Sheet 2100ss]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/thermalcool-data-centers-pumps-thermalcool-spec-sheet-2100ss-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/flyers/uqd-couplings-spec-sheet-letter-na-en.pdf</loc>
+    <lastmod>2025-06-13</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[Gates Universal Quick Disconnect (UQD) Couplings Spec Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/uqd-couplings-spec-sheet-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/infographics/gates-mxt-operational-efficiency-infographic.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Gates MXT Operational Efficiency Infographic]]></title>
+      <gc_content_type><![CDATA[Infographics]]></gc_content_type>
       <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
       <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/operating-manuals/megaclean-manual.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/infographics/gates-mxt-operational-efficiency-infographic.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-      <gc_related_products><![CDATA[7467-000000-000000|7467-000000-000003|7467-000000-000005|7467-000000-000007|7467-000000-000010|74670000|74670001|74670002|74670003|74670005|74671000|74671001|74671002|74673000|74673002|74673003|74673004|74673005|74673006|74673007|74673011|74673012|74673013|74673014|74673015|74673016|74673017|74673018|74673019|74673020|74673021|74673022|74673023|74673024|746750015|746750025|746750035|746750045|746750055|746750065|746750075|746750085|746750095|746750105|746750115|746750125|746750135|746750145|746750155|746750165|746750175|746750185|746750195|746750205|746750215|746750225|746750235|746750245]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
-    <loc>https://www.gates.com/content/dam/documents-library/operating-manuals/gates-sonic-tension-meter-350c-manual-en.pdf</loc>
-    <lastmod>2023-05-30</lastmod>
+    <loc>https://www.gates.com/content/dam/documents-library/infographics/gt4-infographic.pdf</loc>
     <coveo:metadata>
-      <title><![CDATA[Gates Sonic Tension Meter 350c Manual]]></title>
-      <gc_content_type><![CDATA[Operating Manuals]]></gc_content_type>
+      <title><![CDATA[Gt4 Infographic]]></title>
+      <gc_content_type><![CDATA[Infographics]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/infographics/gt4-infographic.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/2021-idea-awards-winners.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[2021 Idea Awards Winners]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/2021-idea-awards-winners.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/2021-motion-supplier-of-the-year-award.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[2021 Motion Supplier of the Year Award]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/2021-motion-supplier-of-the-year-award.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/25-years-of-innovation-then-and-now-gates-corporation.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[25 Years of Innovation Then and Now Gates Corporation]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/25-years-of-innovation-then-and-now-gates-corporation.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/ACBJ-45409_Eprint_Final2.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[ACBJ 45409 Eprint Final2]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/ACBJ-45409_Eprint_Final2.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/aapex-serp-press-release.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Aapex Serp Press Release]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/aapex-serp-press-release.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/advancements-in-synchronous-drive-belt-design-for-industrial-and-consumer-markets.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Advancements in Synchronous Drive Belt Design for Industrial and Consumer Markets]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
       <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_region><![CDATA[Asia Pacific]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/advancements-in-synchronous-drive-belt-design-for-industrial-and-consumer-markets.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/build-o-rama-2024-press-release.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Build O Rama 2024 Press Release]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/build-o-rama-2024-press-release.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/coming-together-hose-coupling-interfaces.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Coming Together Hose Coupling Interfaces]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/coming-together-hose-coupling-interfaces.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/denver-second-graders-get-new-wheels-thanks-to-gates-annual-bike-buildorama.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Denver Second Graders Get New Wheels Thanks to Gates Annual Bike Buildorama]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/denver-second-graders-get-new-wheels-thanks-to-gates-annual-bike-buildorama.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/gates-and-wish-for-wheels-partners-to-help-denvers-castro-elementary.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Gates and Wish for Wheels Partners to Help Denvers Castro Elementary]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/gates-and-wish-for-wheels-partners-to-help-denvers-castro-elementary.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/gates-announces-north-american-organizational-restructure.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Gates Announces North American Organizational Restructure]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/gates-announces-north-american-organizational-restructure.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/gates-becomes-official-belt-sponsor-of-the-texplex-sxs-race-series.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Gates Becomes Official Belt Sponsor of the Texplex Sxs Race Series]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
       <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/operating-manuals/gates-sonic-tension-meter-350c-manual-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/gates-becomes-official-belt-sponsor-of-the-texplex-sxs-race-series.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/gates-carbon-drive-launches-new-mudport-sprocket-line.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Gates Carbon Drive Launches New Mudport Sprocket Line]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/gates-carbon-drive-launches-new-mudport-sprocket-line.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/gates-corporation-to-donate-to-bushfire-appeal.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Gates Corporation to Donate to Bushfire Appeal]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/gates-corporation-to-donate-to-bushfire-appeal.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/gates-expands-ebike-product-range.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Gates Expands Ebike Product Range]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/gates-expands-ebike-product-range.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/gates-g-force-redline-expansion-press-release.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Gates G Force Redline Expansion Press Release]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/gates-g-force-redline-expansion-press-release.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/gates-leap-award-win.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Gates Leap Award Win]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/gates-leap-award-win.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/gates-seventh-annual-build-o-rama-charity-bike-giveaway.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Gates Seventh Annual Build O Rama Charity Bike Giveaway]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/gates-seventh-annual-build-o-rama-charity-bike-giveaway.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/gates-sponsors-denvers-viva-streets.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Gates Sponsors Denvers Viva Streets]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/gates-sponsors-denvers-viva-streets.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/hcw-cindy-cookson-qa-gates.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Hcw Cindy Cookson Qa Gates]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/hcw-cindy-cookson-qa-gates.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/incremental-revenue-stream-hydraulics.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Incremental Revenue Stream Hydraulics]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/incremental-revenue-stream-hydraulics.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/its-sprawling-south-broadway-campus-is-gone-but-the-110-year-old-gates-corp-is-still-very-much-in-business.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Its Sprawling South Broadway Campus Is Gone But the 110 Year Old Gates Corp Is Still Very Much in Business]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_region><![CDATA[Asia Pacific]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/its-sprawling-south-broadway-campus-is-gone-but-the-110-year-old-gates-corp-is-still-very-much-in-business.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/machine-design-magazine-pitstick.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Machine Design Magazine Pitstick]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/machine-design-magazine-pitstick.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/meet-the-dbj-c-suite-award-honorees.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Meet the Dbj C Suite Award Honorees]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/meet-the-dbj-c-suite-award-honorees.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/new-catalogue-app-from-gates-saves-time-adds-value.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[New Catalogue App From Gates Saves Time Adds Value]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/new-catalogue-app-from-gates-saves-time-adds-value.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/parzhuber-announcement-president-emea.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Parzhuber Announcement President Emea]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_region><![CDATA[Europe]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/parzhuber-announcement-president-emea.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/pitstick-guides-gates-through-pandemic.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Pitstick Guides Gates Through Pandemic]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/pitstick-guides-gates-through-pandemic.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/power-transmission-engineering-advanced-belt-drive-systems.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Power Transmission Engineering Advanced Belt Drive Systems]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/power-transmission-engineering-advanced-belt-drive-systems.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/press-release-mobility-downhill-jan2025.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Press Release Mobility Downhill Jan2025]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/press-release-mobility-downhill-jan2025.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/prevent-demolition-attachment-breakdown.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Prevent Demolition Attachment Breakdown]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/prevent-demolition-attachment-breakdown.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/preventing-critical-downtime.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Preventing Critical Downtime]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/preventing-critical-downtime.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/rubber-plastics-news-gates-special-report.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Rubber Plastics News Gates Special Report]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/rubber-plastics-news-gates-special-report.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/seal-award-gates-c2b-press-release.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Seal Award Gates C2b Press Release]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/seal-award-gates-c2b-press-release.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/smart-crimping.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Smart Crimping]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/smart-crimping.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/special-topic-new-technologies-an-industry-on-the-precipice-of-change.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Special Topic New Technologies an Industry on the Precipice of Change]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/special-topic-new-technologies-an-industry-on-the-precipice-of-change.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/the-importance-of-hydraulic-hose-size.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[The Importance of Hydraulic Hose Size]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/the-importance-of-hydraulic-hose-size.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/news/top-5-hydraulic-system-mistakes.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Top 5 Hydraulic System Mistakes]]></title>
+      <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/top-5-hydraulic-system-mistakes.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
@@ -774,75 +911,869 @@
     </coveo:metadata>
   </url>
   <url>
-    <loc>https://www.gates.com/content/dam/documents-library/case-studies/gates-corporation-cereal-air-handler-casestudy.pdf</loc>
-    <lastmod>2020-02-14</lastmod>
+    <loc>https://www.gates.com/content/dam/documents-library/operating-manuals/crimp-data-and-dies-manual.pdf</loc>
     <coveo:metadata>
-      <title><![CDATA[Gates Corporation Cereal Air Handler Case Study 20171108]]></title>
-      <gc_content_type><![CDATA[Case Studies]]></gc_content_type>
+      <title><![CDATA[Crimp Data and Dies Manual]]></title>
+      <gc_content_type><![CDATA[Operating Manuals]]></gc_content_type>
       <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
-      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/case-studies/gates-corporation-cereal-air-handler-casestudy.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/operating-manuals/crimp-data-and-dies-manual.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
-    <loc>https://www.gates.com/content/dam/documents-library/case-studies/gates-corporation-bottling-company-conveyor-casestudy.pdf</loc>
-    <lastmod>2020-02-14</lastmod>
+    <loc>https://www.gates.com/content/dam/documents-library/operating-manuals/ez-align-green-74203000-operating-instructions.pdf</loc>
+    <lastmod>2020-02-25</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Gates Corporation Bottling Company Conveyor Casestudy 20171108]]></title>
-      <gc_content_type><![CDATA[Case Studies]]></gc_content_type>
+      <title><![CDATA[EZ Align Green Precision Laser Alignment Operating Instructions]]></title>
+      <gc_content_type><![CDATA[Operating Manuals]]></gc_content_type>
       <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
       <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/case-studies/gates-corporation-bottling-company-conveyor-casestudy.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/operating-manuals/ez-align-green-74203000-operating-instructions.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
-    <loc>https://www.gates.com/content/dam/documents-library/case-studies/gates-corporation-chemical-dryer-fans-casestudy.pdf</loc>
-    <lastmod>2020-02-14</lastmod>
+    <loc>https://www.gates.com/content/dam/documents-library/operating-manuals/gates-sonic-tension-meter-350c-manual-en.pdf</loc>
+    <lastmod>2023-05-30</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Gates Corporation Chemical Dryer Fans Case Study 20171108]]></title>
-      <gc_content_type><![CDATA[Case Studies]]></gc_content_type>
+      <title><![CDATA[Gates Sonic Tension Meter 350c Manual]]></title>
+      <gc_content_type><![CDATA[Operating Manuals]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
       <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/case-studies/gates-corporation-chemical-dryer-fans-casestudy.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/operating-manuals/gates-sonic-tension-meter-350c-manual-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/operating-manuals/megaclean-manual.pdf</loc>
+    <lastmod>2023-06-28</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[MegaClean Hose and Tube Cleaning Systems]]></title>
+      <gc_content_type><![CDATA[Operating Manuals]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/operating-manuals/megaclean-manual.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[7467-000000-000000|7467-000000-000003|7467-000000-000005|7467-000000-000007|7467-000000-000010|74670000|74670001|74670002|74670003|74670005|74671000|74671001|74671002|74673000|74673002|74673003|74673004|74673005|74673006|74673007|74673011|74673012|74673013|74673014|74673015|74673016|74673017|74673018|74673019|74673020|74673021|74673022|74673023|74673024|746750015|746750025|746750035|746750045|746750055|746750065|746750075|746750085|746750095|746750105|746750115|746750125|746750135|746750145|746750155|746750165|746750175|746750185|746750195|746750205|746750215|746750225|746750235|746750245]]></gc_related_products>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/operating-manuals/mobilecrimp420safetyoperatingmanualdigitaldial.pdf</loc>
+    <lastmod>2021-03-09</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[Mobile Crimp 4-20 Manual]]></title>
+      <gc_content_type><![CDATA[Operating Manuals]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/operating-manuals/mobilecrimp420safetyoperatingmanualdigitaldial.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[7252-000000-000033|7252-000000-000067|725288305|725288315|7259-000000-000075|725902165]]></gc_related_products>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/operating-manuals/power-crimp-707-manual.pdf</loc>
+    <lastmod>2021-03-11</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[PC 707 Crimper]]></title>
+      <gc_content_type><![CDATA[Operating Manuals]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/operating-manuals/power-crimp-707-manual.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[7259-000000-000061|7259-000000-000063|7259-000000-000075|725900295|725902205|725910155|7480-000000-000015]]></gc_related_products>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/operating-manuals/safe-hydraulics-pocket-guide.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Safe Hydraulics Pocket Guide]]></title>
+      <gc_content_type><![CDATA[Operating Manuals]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/operating-manuals/safe-hydraulics-pocket-guide.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/operating-manuals/timken-gates-cross-reference-guide-en.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Timken Gates Cross Reference Guide]]></title>
+      <gc_content_type><![CDATA[Operating Manuals]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/operating-manuals/timken-gates-cross-reference-guide-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/posters/npi-mxg-5k-poster-us-en.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Npi MXG 5k Poster]]></title>
+      <gc_content_type><![CDATA[Posters]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/posters/npi-mxg-5k-poster-us-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/428-4036-gates-def-hotline.pdf</loc>
+    <lastmod>2020-02-14</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[428 4036 Gates Def Hotline Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway|Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/428-4036-gates-def-hotline.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/693-goodreasons-changeover-sell-sheet.pdf</loc>
+    <lastmod>2020-02-14</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[433 0428 Good Reasons Changeover]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/693-goodreasons-changeover-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/accessory-belt-drive-system-sell-sheet-hardware-kit-91051.pdf</loc>
+    <lastmod>2020-02-25</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[428 3506 Accessory Belt Drive System Sell Sheet Hardware Kit 91051]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/accessory-belt-drive-system-sell-sheet-hardware-kit-91051.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[7008-000000-000002|7008-000000-000007]]></gc_related_products>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/alternator-decoupler-pulley-sell-sheet.pdf</loc>
+    <lastmod>2020-02-25</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[428 1765 Alternator Decoupler Pulley Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/alternator-decoupler-pulley-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[7468-000000-000003|7789-000000-000000|77891004|77891009|77891010|77891011|77891012|77891013|77891014|77891015|77891016|77891017|77891018|77891020|77891021|77891022|77891023|77891024|77891025|77891026|77891027|77891028|77891103]]></gc_related_products>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/belt-display-sell-sheet-timing-serpentine.pdf</loc>
+    <lastmod>2020-02-25</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[443 0220 Belt Display Sell Sheet Timing Serpentine]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/belt-display-sell-sheet-timing-serpentine.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/clean-master-plus-sell-sheet-en.pdf</loc>
+    <lastmod>2024-03-22</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[Clean Master Plus Sell Sheet - EMEA]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/clean-master-plus-sell-sheet-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/coolant-outlets-sell-sheet.pdf</loc>
+    <lastmod>2020-02-25</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[428 3451 Coolant Outlets Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/coolant-outlets-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[7412-000000-000000]]></gc_related_products>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/data-center-pumps-sell-sheet-letter-na-en.pdf</loc>
+    <lastmod>2025-11-07</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[Data Center Pumps Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/data-center-pumps-sell-sheet-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/data-master-megaflex-sell-sheet-us-en.pdf</loc>
+    <lastmod>2025-04-30</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[Data Master MegaFlex Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/data-master-megaflex-sell-sheet-us-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[4217-110000-000005]]></gc_related_products>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/data-master-sell-sheet-us-en.pdf</loc>
+    <lastmod>2025-02-24</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[Data Master Cooling Hose Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/data-master-sell-sheet-us-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[4217-110000-000004]]></gc_related_products>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/design-power-modules-bda-sell-sheet-letter-na-en.pdf</loc>
+    <lastmod>2025-06-17</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[Design Power Bicycle Drive Assistant Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/design-power-modules-bda-sell-sheet-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[product_family]]></gc_inferred>
-      <gc_related_products><![CDATA[9388-110000-000001|93893053]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
-    <loc>https://www.gates.com/content/dam/documents-library/case-studies/gates-corporation-cane-juice-pump-casestudy.pdf</loc>
-    <lastmod>2020-02-14</lastmod>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/design-power-modules-tpu-sell-sheet-letter-na-en.pdf</loc>
+    <lastmod>2025-04-11</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Gates Corporation Cane Juice Pump Case Study 20171108]]></title>
-      <gc_content_type><![CDATA[Case Studies]]></gc_content_type>
+      <title><![CDATA[Design Power TPU Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/design-power-modules-tpu-sell-sheet-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/design-power-tpu-sell-sheet-us-en.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Design Power TPU Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/design-power-tpu-sell-sheet-us-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/drivealign-laser-tool-sell-sheet.pdf</loc>
+    <lastmod>2020-02-25</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[428 1873 Drivealign Laser tool Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/drivealign-laser-tool-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/e-belt-sell-sheet.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[E Belt Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/e-belt-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/electric-heater-control-valve-sell-sheet.pdf</loc>
+    <lastmod>2020-02-25</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[428 3381 Electric Heater Control Valve Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/electric-heater-control-valve-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/electric-water-pump-sell-sheet.pdf</loc>
+    <lastmod>2020-02-25</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[428 3294 Electric Water Pump Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/electric-water-pump-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/fan-control-modules-sell-sheet.pdf</loc>
+    <lastmod>2020-02-25</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[428 3306 Fan Control Modules Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/fan-control-modules-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market]]></gc_inferred>
+      <gc_related_products><![CDATA[7912-000000-000000]]></gc_related_products>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/fan-pulley-brackets-sell-sheet.pdf</loc>
+    <lastmod>2020-02-25</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[428 3452 Fan Pulley Brackets Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/fan-pulley-brackets-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[7815-000000-000000|78151001|78151002|78151003|78151004|78151005|78151006|78151007|78151008|78151009|78151010|78151011|78151012|78151013|78151014|78151016]]></gc_related_products>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/gates-heater-hose-assemblies-sell-sheet.pdf</loc>
+    <lastmod>2020-02-25</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[428 3380 Gates Heater Hose Assemblies Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/gates-heater-hose-assemblies-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[3266-000000-000000]]></gc_related_products>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/gates-ptr-motorist-rebates-Info-sheet-en.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Gates Ptr Motorist Rebates Info Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/gates-ptr-motorist-rebates-Info-sheet-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/gates-us-super-hc-mn-and-tri-power-sell-sheet-en.pdf</loc>
+    <lastmod>2024-12-12</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[Super HC MN and Tri-Power Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/gates-us-super-hc-mn-and-tri-power-sell-sheet-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[9012-000000-000000]]></gc_related_products>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/intralogistics-brochure.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Intralogistics Brochure]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/intralogistics-brochure.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/intralogix-lrb-100-sell-sheet-letter-na-en.pdf</loc>
+    <lastmod>2026-09-02</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[Gates IntraLogix LRB-100 Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/intralogix-lrb-100-sell-sheet-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/lrb-77-sellsheet-letter-en.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[LRB 77 Sellsheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/lrb-77-sellsheet-letter-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/lrb45-live-roller-sell-sheet-en.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Lrb45 Live Roller Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/lrb45-live-roller-sell-sheet-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/micro-v-aramid-sell-sheet.pdf</loc>
+    <lastmod>2024-07-01</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[Gates® Accessory Belt Drive System: Micro-V® Aramid]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/micro-v-aramid-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/mxt-xtp-cover-global-sell-sheet-en.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[MXT Xtp Cover Global Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/mxt-xtp-cover-global-sell-sheet-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/npi-mxg-5k-sell-sheet-us-en.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Npi MXG 5k Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/npi-mxg-5k-sell-sheet-us-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/npi-pro-flex-sell-sheet-na-en.pdf</loc>
+    <lastmod>2024-10-31</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[ProFlex Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/npi-pro-flex-sell-sheet-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/poly-chain-carbon-one-sell-sheet-letter-na-en.pdf</loc>
+    <lastmod>2026-09-18</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[Poly Chain Carbon ONE Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/poly-chain-carbon-one-sell-sheet-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/poly-chain-qp4-data-center-infrastructure-sellsheet-na-en.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Poly Chain Qp4 Data Center Infrastructure Sellsheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/poly-chain-qp4-data-center-infrastructure-sellsheet-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/posiclean-sell-sheet.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Posiclean Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/posiclean-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/power-back-and-power-curve-sell-sheet-us-en.pdf</loc>
+    <lastmod>2026-10-27</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[Power Back and Power Curve Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/power-back-and-power-curve-sell-sheet-us-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/powergrip-gt4-belt-sell-sheet.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Powergrip Gt4 Belt Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
       <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
       <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/case-studies/gates-corporation-cane-juice-pump-casestudy.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/powergrip-gt4-belt-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-      <gc_related_products><![CDATA[9268-000000-000001|92747315]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
-    <loc>https://www.gates.com/content/dam/documents-library/case-studies/gates-corporation-bottle-rinser-casestudy.pdf</loc>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/quad-power-4-v-belt-sell-sheet.pdf</loc>
+    <lastmod>2025-05-07</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[Quad-Power 4 Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway|Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/quad-power-4-v-belt-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[9643-000000-000000]]></gc_related_products>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/smart-kit-sell-sheet-a4-gb-en.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Smart Kit Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_region><![CDATA[Europe]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/smart-kit-sell-sheet-a4-gb-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/thermal-pro-sell-sheet.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Thermal Pro Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/thermal-pro-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/thermalcool-data-centers-pumps-sell-sheet-letter-na-en.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Thermalcool Data Centers Pumps Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_region><![CDATA[North America]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/thermalcool-data-centers-pumps-sell-sheet-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/thermostats-and-caps-sell-sheet.pdf</loc>
+    <lastmod>2020-02-25</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[428 3453 Thermostats and Caps Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/thermostats-and-caps-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market]]></gc_inferred>
+      <gc_related_products><![CDATA[7412-000000-000004]]></gc_related_products>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/timing-belts-and-kits.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Timing Belts and Kits]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/timing-belts-and-kits.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/turbocharger-steel-tube-kit-sell-sheet.pdf</loc>
+    <lastmod>2024-07-01</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[Gates® Turbocharger Steel Tube Kit]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/turbocharger-steel-tube-kit-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/variable-valve-timing-solenoids-and-sprockets-en.pdf</loc>
+    <lastmod>2025-02-07</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[Variable Valve Timin Solenoids and Sprockets Sellsheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/variable-valve-timing-solenoids-and-sprockets-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/vent-and-emission-hoses-sell-sheet.pdf</loc>
+    <lastmod>2020-02-25</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[428 1944 Vent and Emission Hoses Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/vent-and-emission-hoses-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/wrat10-roll-stock-sell-sheet.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Wrat10 Roll Stock Sell Sheet]]></title>
+      <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/wrat10-roll-stock-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sustainability/gates-2018-sustainability-report.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Gates 2018 Sustainability Report]]></title>
+      <gc_content_type><![CDATA[Sustainability]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sustainability/gates-2018-sustainability-report.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sustainability/gates-2019-sustainability-report.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Gates 2019 Sustainability Report]]></title>
+      <gc_content_type><![CDATA[Sustainability]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sustainability/gates-2019-sustainability-report.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sustainability/gates-2020-sustainability-report.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Gates 2020 Sustainability Report]]></title>
+      <gc_content_type><![CDATA[Sustainability]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sustainability/gates-2020-sustainability-report.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sustainability/gates-2021-sustainability-report.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Gates 2021 Sustainability Report]]></title>
+      <gc_content_type><![CDATA[Sustainability]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sustainability/gates-2021-sustainability-report.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sustainability/gates-2022-sustainability-report.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Gates 2022 Sustainability Report]]></title>
+      <gc_content_type><![CDATA[Sustainability]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sustainability/gates-2022-sustainability-report.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sustainability/gates-2023-sustainability-report.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Gates 2023 Sustainability Report]]></title>
+      <gc_content_type><![CDATA[Sustainability]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sustainability/gates-2023-sustainability-report.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sustainability/gates-2025-sustainability-report-en.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Gates 2025 Sustainability Report]]></title>
+      <gc_content_type><![CDATA[Sustainability]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sustainability/gates-2025-sustainability-report-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/sustainability/gl-sustainability-report-2024-letter-en-final.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Gl Sustainability Report 2024 Letter En Final]]></title>
+      <gc_content_type><![CDATA[Sustainability]]></gc_content_type>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sustainability/gl-sustainability-report-2024-letter-en-final.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/warranty-forms/gates-automotive-aftermarket-parts-warranty-claims-policies-and-procedures.pdf</loc>
+    <lastmod>2020-08-05</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[Gates Automotive Aftermarket Warranty Policies and Claim Procedures]]></title>
+      <gc_content_type><![CDATA[Warranty Forms]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/warranty-forms/gates-automotive-aftermarket-parts-warranty-claims-policies-and-procedures.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/warranty-forms/gates-warranty-claim-form-automotive-aftermarket-parts.pdf</loc>
+    <lastmod>2020-08-19</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[Gates Warranty Claim Form All Other Automotive Aftermarket Parts]]></title>
+      <gc_content_type><![CDATA[Warranty Forms]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/warranty-forms/gates-warranty-claim-form-automotive-aftermarket-parts.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/whitepapers/draftguard-white-paper.pdf</loc>
     <lastmod>2020-02-14</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Gates Corporation Bottle Rinser Casestudy 20171108]]></title>
-      <gc_content_type><![CDATA[Case Studies]]></gc_content_type>
+      <title><![CDATA[Draftguard White Paper - Solcing Windmill Problems on Belt Ache Fan Systems]]></title>
+      <gc_content_type><![CDATA[Whitepapers]]></gc_content_type>
       <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
       <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
-      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/case-studies/gates-corporation-bottle-rinser-casestudy.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/whitepapers/draftguard-white-paper.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
-      <gc_related_products><![CDATA[7715-000000-000001|77183050]]></gc_related_products>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/whitepapers/gates-whitepaper-overhung-load-20171109.pdf</loc>
+    <lastmod>2020-02-25</lastmod>
+    <coveo:metadata>
+      <title><![CDATA[Tech Tipgates White Paper Overhung Load]]></title>
+      <gc_content_type><![CDATA[Whitepapers]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/whitepapers/gates-whitepaper-overhung-load-20171109.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
