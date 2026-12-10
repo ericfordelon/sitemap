@@ -2,13 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:coveo="https://www.coveo.com/en/company/about-us">
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/application-specs/cheat-sheet-industrialhoserange-us-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Cheat Sheet Industrialhoserange]]></title>
+      <title><![CDATA[Industrial Hose Specs Guide Sheet]]></title>
       <gc_content_type><![CDATA[Application Specs]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
       <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/application-specs/cheat-sheet-industrialhoserange-us-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
@@ -56,8 +60,9 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/brochures/tpu-one-pager-digtial-letter-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[TPU One Pager Digtial]]></title>
+      <title><![CDATA[TPU Belts Applications and Features]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
       <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
       <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
@@ -184,52 +189,62 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/case-studies/poultry-process-case-study-gb-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Poultry Process Case Study]]></title>
+      <title><![CDATA[Poultry Processes Case Study]]></title>
       <gc_content_type><![CDATA[Case Studies]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_region><![CDATA[Europe]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/case-studies/poultry-process-case-study-gb-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/flyers/calculator-belt-savings-flyer-letter-na-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Calculator Belt Savings Flyer]]></title>
+      <title><![CDATA[Gates Synchronous Belt Savings Calculator Flyer]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
       <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/calculator-belt-savings-flyer-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[product_family]]></gc_inferred>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/flyers/calculator-belt-tension-flyer-letter-na-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Calculator Belt Tension Flyer]]></title>
+      <title><![CDATA[Gates Industrial Belt Tension Calculator Flyer]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
       <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/calculator-belt-tension-flyer-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[product_family]]></gc_inferred>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/flyers/calculator-c2b-conversion-flyer-letter-na-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Calculator C2b Conversion Flyer]]></title>
+      <title><![CDATA[Gates Chain to Belt Conversion Calculator Flyer]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
       <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/calculator-c2b-conversion-flyer-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market]]></gc_inferred>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
@@ -249,48 +264,63 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/flyers/data-centers-flyer-formed-hose-letter-na-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Data Centers Flyer Formed Hose]]></title>
+      <title><![CDATA[Gates Data Center Formed Hose Design Flyer]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
       <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
       <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/data-centers-flyer-formed-hose-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[product_family]]></gc_inferred>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/flyers/data-centers-pumps-selection-guide-letter-na-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Data Centers Pumps Selection Guide]]></title>
+      <title><![CDATA[Data Center Pump Selection Guide]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
       <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/data-centers-pumps-selection-guide-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/flyers/data-master-flyer-assemblies-letter-na-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Data Master Flyer Assemblies]]></title>
+      <title><![CDATA[Data Center Hose Assembly Capabilities Flyer]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
       <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/data-master-flyer-assemblies-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/flyers/data-master-megaflex-spec-sheet-letter-na-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Data Master Megaflex Spec Sheet]]></title>
+      <title><![CDATA[Data Master MegaFlex Spec Sheet]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
       <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/data-master-megaflex-spec-sheet-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[4217-110000-000005]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -355,46 +385,66 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/flyers/npi-ewp-flyers-axial-flux-130-350w-digital-a4-emea-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Npi Ewp Flyers Axial Flux 130 350w Digital A4 Emea]]></title>
+      <title><![CDATA[ThermalPro Axial Flux 130-350W Platform Flyer]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_region><![CDATA[Europe]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/npi-ewp-flyers-axial-flux-130-350w-digital-a4-emea-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[7705-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/flyers/npi-ewp-flyers-axial-flux-400-2kw-digital-a4-emea-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Npi Ewp Flyers Axial Flux 400 2kw Digital A4 Emea]]></title>
+      <title><![CDATA[ThermalPro Axial Flux 400-2.5kW Platform Flyer]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_region><![CDATA[Europe]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/npi-ewp-flyers-axial-flux-400-2kw-digital-a4-emea-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[7705-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/flyers/npi-ewp-flyers-radial-flux-12-20w-digital-a4-emea-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Npi Ewp Flyers Radial Flux 12 20w Digital A4 Emea]]></title>
+      <title><![CDATA[ThermalPro Radial Flux 12-20W Platform Flyer]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_region><![CDATA[Europe]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/npi-ewp-flyers-radial-flux-12-20w-digital-a4-emea-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[7705-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/flyers/npi-ewp-flyers-radial-flux-30-120w-digital-a4-emea-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Npi Ewp Flyers Radial Flux 30 120w Digital A4 Emea]]></title>
+      <title><![CDATA[ThermalPro Radial Flux 30-120W Platform Flyer]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_region><![CDATA[Europe]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/npi-ewp-flyers-radial-flux-30-120w-digital-a4-emea-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[7705-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -430,35 +480,47 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/flyers/thermalcool-data-centers-pumps-selection-guide-letter-na-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Thermalcool Data Centers Pumps Selection Guide]]></title>
+      <title><![CDATA[Gates ThermalCool Data Center Pumps Selection Guide]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
       <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/thermalcool-data-centers-pumps-selection-guide-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/flyers/thermalcool-data-centers-pumps-thermalcool-spec-sheet-2100-letter-na-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Thermalcool Data Centers Pumps Thermalcool Spec Sheet 2100]]></title>
+      <title><![CDATA[Gates ThermalCool 2100 Pump for Data Centers Spec Sheet]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission|Fluid Power]]></gc_product_family>
       <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/thermalcool-data-centers-pumps-thermalcool-spec-sheet-2100-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/flyers/thermalcool-data-centers-pumps-thermalcool-spec-sheet-2100ss-letter-na-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Thermalcool Data Centers Pumps Thermalcool Spec Sheet 2100ss]]></title>
+      <title><![CDATA[Gates ThermalCool 2100SS Pump for Data Centers Spec Sheet]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission|Fluid Power]]></gc_product_family>
       <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/flyers/thermalcool-data-centers-pumps-thermalcool-spec-sheet-2100ss-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
@@ -478,8 +540,9 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/infographics/gates-mxt-operational-efficiency-infographic.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Gates MXT Operational Efficiency Infographic]]></title>
+      <title><![CDATA[Gates MXT Infographic - Operational Efficiency]]></title>
       <gc_content_type><![CDATA[Infographics]]></gc_content_type>
       <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
       <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
@@ -491,18 +554,23 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/infographics/gt4-infographic.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Gt4 Infographic]]></title>
+      <title><![CDATA[GT4 Infographic]]></title>
       <gc_content_type><![CDATA[Infographics]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/infographics/gt4-infographic.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/2021-idea-awards-winners.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[2021 Idea Awards Winners]]></title>
+      <title><![CDATA[2021 IDEA! Awards Winners]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
@@ -511,26 +579,35 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/2021-motion-supplier-of-the-year-award.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[2021 Motion Supplier of the Year Award]]></title>
+      <title><![CDATA[Gates Awarded Motion’s 2021 Supplier of the Year Award]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/2021-motion-supplier-of-the-year-award.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/25-years-of-innovation-then-and-now-gates-corporation.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
       <title><![CDATA[25 Years of Innovation Then and Now Gates Corporation]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/25-years-of-innovation-then-and-now-gates-corporation.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/ACBJ-45409_Eprint_Final2.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
       <title><![CDATA[ACBJ 45409 Eprint Final2]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
@@ -541,16 +618,21 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/aapex-serp-press-release.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
       <title><![CDATA[Aapex Serp Press Release]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/aapex-serp-press-release.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/advancements-in-synchronous-drive-belt-design-for-industrial-and-consumer-markets.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
       <title><![CDATA[Advancements in Synchronous Drive Belt Design for Industrial and Consumer Markets]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
@@ -565,18 +647,22 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/build-o-rama-2024-press-release.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
       <title><![CDATA[Build O Rama 2024 Press Release]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/build-o-rama-2024-press-release.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/coming-together-hose-coupling-interfaces.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Coming Together Hose Coupling Interfaces]]></title>
+      <title><![CDATA[Coming Together: Hose-Coupling Interfaces]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
       <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
       <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
@@ -588,8 +674,9 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/denver-second-graders-get-new-wheels-thanks-to-gates-annual-bike-buildorama.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Denver Second Graders Get New Wheels Thanks to Gates Annual Bike Buildorama]]></title>
+      <title><![CDATA[Denver second-graders get new wheels thanks to Gates annual bike “BuildORama”]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
@@ -598,122 +685,162 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/gates-and-wish-for-wheels-partners-to-help-denvers-castro-elementary.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
       <title><![CDATA[Gates and Wish for Wheels Partners to Help Denvers Castro Elementary]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/gates-and-wish-for-wheels-partners-to-help-denvers-castro-elementary.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/gates-announces-north-american-organizational-restructure.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Gates Announces North American Organizational Restructure]]></title>
+      <title><![CDATA[Gates Announces North American Organizational Restructure to Better Support Growth Initiatives]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/gates-announces-north-american-organizational-restructure.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/gates-becomes-official-belt-sponsor-of-the-texplex-sxs-race-series.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Gates Becomes Official Belt Sponsor of the Texplex Sxs Race Series]]></title>
+      <title><![CDATA[Gates Becomes Official Belt Sponsor of the TexPlex SxS Race Series]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
       <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/gates-becomes-official-belt-sponsor-of-the-texplex-sxs-race-series.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[product_family]]></gc_inferred>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/gates-carbon-drive-launches-new-mudport-sprocket-line.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Gates Carbon Drive Launches New Mudport Sprocket Line]]></title>
+      <title><![CDATA[Gates Carbon Drive Launches New MudPort Sprocket Line for Off-Road Electric Two-Wheelers]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
       <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/gates-carbon-drive-launches-new-mudport-sprocket-line.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[product_family]]></gc_inferred>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/gates-corporation-to-donate-to-bushfire-appeal.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Gates Corporation to Donate to Bushfire Appeal]]></title>
+      <title><![CDATA[Gates Corporation to Donate to Victorian Bushfire Appeal]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission|Fluid Power]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/gates-corporation-to-donate-to-bushfire-appeal.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/gates-expands-ebike-product-range.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Gates Expands Ebike Product Range]]></title>
+      <title><![CDATA[Gates Expands EBike Product Range Pushes Into Electric Motorcycle and EScooter Markets]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway|Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/gates-expands-ebike-product-range.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/gates-g-force-redline-expansion-press-release.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Gates G Force Redline Expansion Press Release]]></title>
+      <title><![CDATA[Gates Expands G-Force RedLine CVT belt portfolio to more UTVs, ATVs, and Snowmobiles]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/gates-g-force-redline-expansion-press-release.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[9824-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/gates-leap-award-win.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
       <title><![CDATA[Gates Leap Award Win]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/gates-leap-award-win.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/gates-seventh-annual-build-o-rama-charity-bike-giveaway.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Gates Seventh Annual Build O Rama Charity Bike Giveaway]]></title>
+      <title><![CDATA[Microsoft Word - 2023 Gates Build O Rama Release FINAL]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/gates-seventh-annual-build-o-rama-charity-bike-giveaway.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/gates-sponsors-denvers-viva-streets.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
       <title><![CDATA[Gates Sponsors Denvers Viva Streets]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/gates-sponsors-denvers-viva-streets.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/hcw-cindy-cookson-qa-gates.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Hcw Cindy Cookson Qa Gates]]></title>
+      <title><![CDATA[The Advantages of ‘Wrapped’ and ‘Smooth’ Hydraulic Hose Covers]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/hcw-cindy-cookson-qa-gates.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/incremental-revenue-stream-hydraulics.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Incremental Revenue Stream Hydraulics]]></title>
+      <title><![CDATA[Incremental Revenue Stream: Hydraulics]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
       <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
       <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
@@ -725,8 +852,9 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/its-sprawling-south-broadway-campus-is-gone-but-the-110-year-old-gates-corp-is-still-very-much-in-business.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Its Sprawling South Broadway Campus Is Gone But the 110 Year Old Gates Corp Is Still Very Much in Business]]></title>
+      <title><![CDATA[Its sprawling South Broadway campus is gone, but the 110-year-old Gates Corp. is still very much in business]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
       <gc_region><![CDATA[Asia Pacific]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
@@ -736,18 +864,23 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/machine-design-magazine-pitstick.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
       <title><![CDATA[Machine Design Magazine Pitstick]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/machine-design-magazine-pitstick.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/meet-the-dbj-c-suite-award-honorees.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Meet the Dbj C Suite Award Honorees]]></title>
+      <title><![CDATA[Meet The Dbj C Suite Award Honorees]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
@@ -756,27 +889,36 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/new-catalogue-app-from-gates-saves-time-adds-value.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[New Catalogue App From Gates Saves Time Adds Value]]></title>
+      <title><![CDATA[New Catalogue App from Gates Saves Time, Adds Value]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/new-catalogue-app-from-gates-saves-time-adds-value.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/parzhuber-announcement-president-emea.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Parzhuber Announcement President Emea]]></title>
+      <title><![CDATA[Josef Parzhuber Joins Gates Sas President of Europe, Middle East and Africa (EMEA) Region]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission|Fluid Power]]></gc_product_family>
       <gc_region><![CDATA[Europe]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/parzhuber-announcement-president-emea.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/pitstick-guides-gates-through-pandemic.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
       <title><![CDATA[Pitstick Guides Gates Through Pandemic]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
@@ -787,28 +929,35 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/power-transmission-engineering-advanced-belt-drive-systems.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Power Transmission Engineering Advanced Belt Drive Systems]]></title>
+      <title><![CDATA[Advanced Belt Drive Systems]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
       <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/power-transmission-engineering-advanced-belt-drive-systems.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[product_family]]></gc_inferred>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[9999-000000-000002]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/press-release-mobility-downhill-jan2025.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
       <title><![CDATA[Press Release Mobility Downhill Jan2025]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/press-release-mobility-downhill-jan2025.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/prevent-demolition-attachment-breakdown.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
       <title><![CDATA[Prevent Demolition Attachment Breakdown]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
@@ -819,6 +968,7 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/preventing-critical-downtime.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
       <title><![CDATA[Preventing Critical Downtime]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
@@ -829,48 +979,63 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/rubber-plastics-news-gates-special-report.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Rubber Plastics News Gates Special Report]]></title>
+      <title><![CDATA[Rubber Plastics News - Innovation in Hydraulic Hose, Couplings Industry]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/rubber-plastics-news-gates-special-report.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/seal-award-gates-c2b-press-release.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
       <title><![CDATA[Seal Award Gates C2b Press Release]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
       <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/seal-award-gates-c2b-press-release.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[market]]></gc_inferred>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/smart-crimping.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Smart Crimping]]></title>
+      <title><![CDATA[Is Smart Crimping the Future in Hose Assembly?]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/smart-crimping.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/special-topic-new-technologies-an-industry-on-the-precipice-of-change.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Special Topic New Technologies an Industry on the Precipice of Change]]></title>
+      <title><![CDATA[Special Topic- New Technologies- An Industry on The Precipice Of Change]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/news/special-topic-new-technologies-an-industry-on-the-precipice-of-change.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/the-importance-of-hydraulic-hose-size.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
       <title><![CDATA[The Importance of Hydraulic Hose Size]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
@@ -884,6 +1049,7 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/news/top-5-hydraulic-system-mistakes.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
       <title><![CDATA[Top 5 Hydraulic System Mistakes]]></title>
       <gc_content_type><![CDATA[News]]></gc_content_type>
@@ -912,8 +1078,9 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/operating-manuals/crimp-data-and-dies-manual.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Crimp Data and Dies Manual]]></title>
+      <title><![CDATA[Crimp Data & Dies Manual 35019 / 428-7365]]></title>
       <gc_content_type><![CDATA[Operating Manuals]]></gc_content_type>
       <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
       <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
@@ -921,6 +1088,7 @@
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/operating-manuals/crimp-data-and-dies-manual.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[3215-000000-000000|3215-000000-000001|3221-000000-000000|3223-000000-000000|3317-000000-000000|4219-000000-000003|7107-110000-000020|710702175|7266-000000-000000|7266-000000-000001|7266-000000-000002|726600075|726600135|726607035|726607335|726607345|7277-000000-000005|72771850|72771851|72771852|72771853|72771854|72771855|72771950|72771951|72771952|72771954|72771960|72771961|72771963|72771964|72771965|7332-000000-000125|7334-000000-000001|7334-000000-000008|7334-000000-000010|733428615|733428625|733428635|733460035|733460155|733460555|733460565|733460575|733460585|733460755|7336-000000-000004|733611985|733611995|733612005|733612015|7337-000000-000001|733711985|733712005|733712015|7338-000000-000005|7338-000000-000007|733811985|733812695|7347-000000-000062|7347-000000-000063|7347-000000-000064|7347-000000-000116|7347-000000-000117|7347-000000-000132|7347-000000-000136|734702875|734702905|734702945|734702955|734702965|734702975|734702985|734702995|734703105|734703115|734703125|734703135|734703145|734703155|734703165|734703175|734703185|734703195|734780065|734780205|734785915|734785925|734785935|734785945|7348-000000-000000|7362-000000-000015|7362-000000-000024|7362-000000-000025|736251305|736251345|736251415|736251425|736251435|736251445|736251465|736251475|736251485|736251495|736251505|736251525|736251535|736251545|736251565|736251585|736251595|736251625|736251655|736251665|736251675|736251685|736251705|736251725|736251755|736251865|736251885|7480-000000-000004|74807006|7482-000000-000031|74821123|7483-000000-000000|7483-000000-000001|7483-000000-000006|74830548|7753-000000-000003|7753-000000-000004|7753-000000-000005|7753-000000-000006|7753-000000-000007|7753-000000-000008|7753-000000-000009|7753-000000-000010|7753-000000-000011|7753-000000-000012|7753-000000-000013|7753-000000-000014|7753-000000-000015|7753-110000-000017|775300015|775300025|775300035|775300045|775300055|775300065|775300075|775300085|775300095|775300105|775300145|775300175|775310015|775310025|775310035|775310045|775310055|775310065|775310075|775310085|775310095|775310105|775310145|775310175|775310195|775310205|775310365|775310385|775310395|775310415|775310425|775310435|775320215|775320225|775320235|775320245|775320255|775320265|775320275|775320285|775320295|775320305|775320315|775320325|775320335|775320345|775320355|775320365|775320375|775320385|775320395|775320405|775320415|775320425|775320495|775320505|775320515|775320525|775320535|775320545|775320555|775320565|775320575|775320585|775320595|775320605|775320615|775320625|775320635|775320645|775320665|775320695|775320705|775320715]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
@@ -998,6 +1166,7 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/operating-manuals/safe-hydraulics-pocket-guide.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
       <title><![CDATA[Safe Hydraulics Pocket Guide]]></title>
       <gc_content_type><![CDATA[Operating Manuals]]></gc_content_type>
@@ -1007,22 +1176,28 @@
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/operating-manuals/safe-hydraulics-pocket-guide.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[7100-000000-000015|7100-000000-000041|710000115|7101-000000-000001|7103-000000-000001|7129-110000-000010|7259-000000-000000|7259-000000-000002|7259-000000-000003|7259-000000-000007|7303-110000-000014|7332-000000-000014|7334-000000-000004|7334-000000-000005|7341-000000-000009|7341-000000-000042|7347-000000-000014|7347-000000-000065|7347-000000-000087|7347-000000-000118|7348-000000-000004|7362-000000-000004|7362-000000-000017|7821-000000-000003|7821-000000-000011]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/operating-manuals/timken-gates-cross-reference-guide-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
       <title><![CDATA[Timken Gates Cross Reference Guide]]></title>
       <gc_content_type><![CDATA[Operating Manuals]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/operating-manuals/timken-gates-cross-reference-guide-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market]]></gc_inferred>
+      <gc_related_products><![CDATA[8423-000000-000000|84236716|84236717|84236718|84236719|84236720|84236721|84236722|84236723|84236724|84236725|84236726|84236727|84236728|84236729|84236730|84236731|84236732|84236733|84236734|84236735|84236736|84236737|84236738|84236739|84236740|84236741|84236742|84236743|84236744|84236745|84236746|84236747|84236748|84236749|84236750|84236751|84236752|84236753|84236754|84236755|84236756|84236757|84236758|84236759|84236760|84236761|84236762|84236774|9012-000000-000000|90122100|90122103|90122105|90122110|90122112|90122120|90122128|90122144|90122173|90126103|90126105|90126110|90126112|90126120|90126128|90126144|90126173|90132100|90132103|90132105|90132106|90132108|90132112|90132113|90132115|90132116|90132120|90132123|90132124|90132128|90132133|90132136|90132140|90132144|90132148|90132150|90132158|90132162|90132173|90132180|90132195|90132205|90132210|90132225|90132255|90132270|90132300|90136100|90136103|90136105|90136106|90136108|90136112|90136113|90136115|90136116|90136120|90136124|90136128|90136133|90136136|90136140|90136144|90136150|90142100|90142101|90142105|90142106|90142109|90142112|90142115|90142120|90142128|90142133|90142136|90142144|90142150|90142158|90142162|90142173|90142180|90142190|90142195|90142210|90142225|90142240|90142255|90142270|90142300|90142330|90146100|90146101|90146105|90146106|90146109|90146112|90146115|90146120|90146128|90146133|90146136|90146144|9052-000000-000000|90520105|90520112|90520120|90520128|90520148|90530100|90530103|90530105|90530107|90530108|90530111|90530112|90530116|90530117|90530118|90530120|90530122|90530123|90530124|90530128|90530129|90530130|90530136|90530140|90530144|90530155|90530158|90530162|90530168|90530169|90530170|90530173|90530180|90530182|90530190|90530195|90530210|90530225|90530226|90530228|90530230|90530240|90530255|90530270|90530277|90530285|90530300|90540105|90540112|90540120|90540128|90540136|90540144|90540158|90540162|90540173|90540180|90540195|90540210|90540240|90540255|90540270|90540300|90540330|90540360|90540390|90540420|90541006|90541007|90850003|90850004|9093-000000-000000|90932035|90932038|90932040|90932041|90932042|90932043|90932044|90932046|90932048|90932050|90932051|90932052|90932053|90932054|90932055|90932056|90932057|90932058|90932059|90932060|90932061|90932062|90932063|90932064|90932065|90932066|90932067|90932068|90932070|90932071|90932072|90932073|90932074|90932075|90932077|90932078|90932079|90932080|90932081|90932082|90932083|90932085|90932087|90932088|90932090|90932093|90932095|90932096|90932097|90932099|90932100|90932103|90932105|90932108|90932112|90932120|90932124|90932128|90932130|90932133|90932136|90932138|90932140|90932144|90932148|90932158|90932162|90932173|90932180|90932195|90932210|90932225|90932240|90932255|90932270|90932300|90932315|90933035|90933038|90933040|90933041|90933042|90933043|90933044|90933046|90933048|90933050|90933051|90933052|90933053|90933054|90933055|90933056|90933057|90933058|90933059|90933060|90933061|90933062|90933063|90933064|90933065|90933066|90933067|90933068|90933070|90933071|90933072|90933073|90933074|90933075|90933077|90933078|90933079|90933080|90933081|90933082|90933083|90933085|90933087|90933088|90933090|90933093|90933095|90933096|90933097|90933099|90933100|90933103|90933105|90933108|90933112|90933120|90933124|90933128|90933130|90933133|90933136|90933138|90933140|90933144|90933148|90933158|90933162|90933173|90933180|90933195|90933210|90933225|90933240|90933255|90933270|90933300|90933315|90934035|90934038|90934040|90934041|90934042|90934043|90934044|90934046|90934048|90934050|90934051|90934052|90934053|90934054|90934055|90934056|90934057|90934058|90934059|90934060|90934061|90934062|90934063|90934064|90934065|90934066|90934067|90934068|90934070|90934071|90934072|90934073|90934074|90934075|90934077|90934078|90934079|90934080|90934081|90934082|90934083|90934085|90934087|90934088|90934090|90934093|90934095|90934096|90934097|90934099|90934100|90934103|90934105|90934108|90934112|90934120|90934124|90934128|90934130|90934133|90934136|90934138|90934140|90934144|90934148|90934158|90934162|90934173|90934180|90934195|90934210|90934225|90934240|90934255|90934270|90934300|90934315|90935035|90935038|90935040|90935041|90935042|90935043|90935044|90935046|90935048|90935050|90935051|90935052|90935053|90935054|90935055|90935056|90935057|90935058|90935059|90935060|90935061|90935062|90935063|90935064|90935065|90935066|90935067|90935068|90935070|90935071|90935072|90935073|90935074|90935075|90935077|90935078|90935079|90935080|90935081|90935082|90935083|90935085|90935087|90935088|90935090|90935093|90935095|90935096|90935097|90935099|90935100|90935103|90935105|90935108|90935112|90935120|90935124|90935128|90935133|90935136|90935144|90935148|90935158|90935162|90935173|90935180|90935195|90935210|90935225|90935240|90935255|90935270|90935300|90935315|90936035|90936038|90936040|90936041|90936042|90936043|90936044|90936046|90936048|90936050|90936051|90936052|90936053|90936054|90936055|90936056|90936057|90936058|90936059|90936060|90936061|90936062|90936063|90936064|90936065|90936066|90936067|90936068|90936070|90936071|90936072|90936073|90936074|90936075|90936077|90936078|90936079|90936080|90936081|90936082|90936083|90936085|90936087|90936088|90936090|90936093|90936095|90936096|90936097|90936099|90936100|90936103|90936105|90936108|90936112|90936120|90936124|90936128|90936133|90936136|90936144|90936148|90936158|90936162|90936173|90936180|90936195|90936210|90936225|90936240|90936255|90936270|90936300|90936315|90942060|90942068|90942075|90942081|90942085|90942090|90942096|90942099|90942100|90942105|90942108|90942109|90942112|90942120|90942124|90942128|90942136|90942144|90942158|90942162|90942173|90942180|90942195|90942210|90942225|90942240|90942255|90942270|90942285|90942300|90942315|90942330|90942345|90942360|90942390|90942420|90943060|90943068|90943075|90943081|90943085|90943090|90943096|90943099|90943100|90943105|90943108|90943109|90943112|90943120|90943124|90943128|90943136|90943144|90943158|90943162|90943173|90943180|90943195|90943210|90943225|90943240|90943255|90943270|90943285|90943300|90943315|90943330|90943345|90943360|90943390|90943420|90944060|90944068|90944075|90944081|90944085|90944090|90944096|90944099|90944100|90944105|90944108|90944109|90944112|90944120|90944124|90944128|90944136|90944144|90944158|90944162|90944173|90944180|90944195|90944210|90944225|90944240|90944255|90944270|90944285|90944300|90944315|90944330|90944345|90944360|90944390|90944420|90945060|90945068|90945075|90945081|90945085|90945090|90945096|90945099|90945100|90945105|90945108|90945109|90945112|90945120|90945124|90945128|90945136|90945144|90945158|90945162|90945173|90945180|90945195|90945210|90945225|90945240|90945255|90945270|90945285|90945300|90945315|90945330|90945345|90945360|90945390|90945420|90946060|90946068|90946075|90946081|90946085|90946090|90946096|90946099|90946100|90946105|90946108|90946109|90946112|90946120|90946124|90946128|90946136|90946144|90946158|90946162|90946173|90946180|90946195|90946210|90946225|90946240|90946255|90946270|90946285|90946300|90946315|90946330|90946345|90946360|90946390|90946420|90952144|90952158|90952173|90952180|90952195|90952210|90952240|90952255|90952270|90952285|90952300|90952315|90952330|90952345|90952360|90952390|90952420|90952450|90952540|90952600|90953144|90953158|90953173|90953180|90953195|90953210|90953225|90953240|90953255|90953270|90953285|90953300|90953315|90953330|90953345|90953360|90953390|90953420|90953450|90953480|90953540|90953600|90953660|90954144|90954158|90954173|90954180|90954195|90954210|90954225|90954240|90954255|90954270|90954285|90954300|90954315|90954330|90954345|90954360|90954390|90954420|90954450|90954480|90954540|90954600|90954660|90955144|90955158|90955173|90955180|90955195|90955210|90955225|90955240|90955255|90955270|90955285|90955300|90955315|90955330|90955345|90955360|90955390|90955420|90955450|90955480|90955540|90955600|90955660|90956144|90956180|90956210|90956225|90956240|90956255|90956270|90956285|90956300|90956315|90956330|90956345|90956360|90956390|90956420|90956450|90956660|9098-000000-000000|90982051|90982053|90982055|90982056|90982058|90982060|90982062|90982063|90982064|90982065|90982066|90982067|90982068|90982070|90982071|90982075|90982077|90982079|90982081|90982083|90982085|90982090|90982093|90982095|90982097|90982100|90982103|90982105|90982112|90982128|90982136|90982144|90982158|90983051|90983053|90983055|90983056|90983058|90983060|90983062|90983063|90983064|90983065|90983066|90983067|90983068|90983070|90983071|90983075|90983077|90983079|90983081|90983083|90983085|90983090|90983093|90983097|90983100|90983103|90983105|90983112|90983128|90983136|90983144|90983158|90984051|90984053|90984055|90984056|90984058|90984060|90984062|90984063|90984064|90984065|90984066|90984067|90984068|90984070|90984071|90984075|90984077|90984079|90984081|90984083|90984085|90984090|90984093|90984097|90984100|90984103|90984105|90984112|90984128|90984136|90984144|90984158|90985051|90985053|90985055|90985056|90985058|90985060|90985062|90985063|90985064|90985065|90985066|90985067|90985068|90985070|90985071|90985075|90985077|90985079|90985081|90985083|90985085|90985090|90985093|90985097|90985100|90985103|90985105|90985112|90985136|90985144|90985158|90986051|90986053|90986055|90986056|90986058|90986060|90986062|90986063|90986064|90986065|90986066|90986067|90986068|90986070|90986071|90986075|90986077|90986079|90986081|90986083|90986085|90986090|90986093|90986097|90986100|90986103|90986105|90986112|90986128|90986136|90986144|90986158|90992075|90992081|90992085|90992090|90992096|90992105|90992112|90992120|90992136|90992144|90992162|90992173|90993075|90993081|90993085|90993090|90993096|90993105|90993112|90993120|90993136|90993144|90993162|90993173|90994075|90994081|90994085|90994090|90994096|90994105|90994112|90994120|90994136|90994144|90994162|90994173|90995075|90995081|90995085|90995090|90995096|90995105|90995112|90995120|90995136|90995144|90995162|90995173|90996144|91790009|91790010|91790011|9180-000000-000000|91815080|91815085|91815090|91815095|91815100|91815106|91815112|91815118|91815132|91815170|918210150|918210180|918210190|918210200|918210212|918210224|918210236|918210250|918210265|918210280|918210300|918210315|918210335|918210355|918210375|918212150|918212180|918212190|918212200|918212212|918212224|918212236|918212250|918212265|918212280|918212300|918212315|918212335|918212355|918212375|91824150|91824170|91824180|91824190|91824200|91824212|91824224|91824236|91824250|91824265|91824280|91824300|91824315|91824335|91824355|91824375|91824400|91825150|91825180|91825190|91825200|91825212|91825224|91825236|91825250|91825265|91825280|91825300|91825315|91825335|91825355|91825375|91826150|91826180|91826190|91826200|91826212|91826224|91826236|91826250|91826265|91826280|91826300|91826315|91826335|91826355|91828150|91828180|91828190|91828200|91828212|91828224|91828236|91828250|91828265|91828280|91828300|91828315|91828335|91828355|91828375|9186-000000-000000|91860100|91860103|91860105|91860108|91860110|91860112|91860115|91860116|91860120|91860124|91860128|91860130|91860133|91860135|91860136|91860140|91860142|91860144|91860148|91860150|91860154|91860158|91860162|91860173|91860180|91860195|91870100|91870105|91870112|91870120|91870128|91870136|91870144|91870158|91870162|91870173|91870180|91870195|91870240|92013100|92013106|92013112|92013118|92013125|92013132|92013140|92013265|92013300|92013425|92013475|92015045|92015047|92015049|92015050|92015051|92015053|92015054|92015055|92015056|92015057|92015058|92015059|92015060|92015061|92015063|92015065|92015066|92015067|92015068|92015069|92015071|92015073|92015074|92015075|92015078|92015080|92015081|92015084|92015085|92015086|92015088|92015090|92015093|92015095|92015096|92015100|92015103|92015106|92015108|92015112|92015115|92015118|92015123|92015125|92015132|92015140|92015160|92017325|92017328|92017331|92017333|92017335|920173350|92017337|92017340|920173400|92017345|92017350|92017353|92017356|92017360|92017363|92017367|92017371|92017375|92017380|92017385|92017390|92017395|92224798|9332-000000-000000|93340500|93340530|93340560|93340600|93340630|93340670|93340710|93340750|93340800|93340850|93340900|93340950|93341000|93341060|93341120|93341180|93341250|93341320|93341400|93341500|93341600|93341700|93341800|93341900|93342000|93342120|93342240|93342360|93342500|93342650|93342800|93343000|93343150|93343350|93343550|933461000|933461060|933461120|933461180|933461250|933461320|933461400|933461500|93346500|93346530|93346560|93346600|93346630|93346670|93346710|93346750|93346800|93346850|93346900|93346950|93361000|93361060|93361120|93361180|93361250|93361320|93361400|93361500|93361600|93361700|93361800|93361900|93362000|93362120|93362240|93362360|93362500|93362650|93362800|93363000|93363150|93363350|93363550|93363750|93364000|93364250|93364500|93364750|93365000|93852033|93852035|93852037|93852040|93852042|93852045|93852047|93852050|93852053|93852056|93852060|93852063|93852067|93852071|93852075|93852080|93852085|93852090|93852095|93852100|93852106|93852112|93852118|93852125|93852132|93852140|93853033|93853035|93853037|93853040|93853042|93853045|93853047|93853050|93853053|93853056|93853060|93853063|93853067|93853071|93853075|93853080|93853085|93853090|93853095|93853100|93853106|93853112|93853118|93853125|93853132|93853140|93854033|93854035|93854037|93854040|93854042|93854045|93854047|93854050|93854053|93854056|93854060|93854063|93854067|93854071|93854075|93854080|93854085|93854090|93854095|93854100|93854106|93854112|93854118|93854125|93854132|93854140|93855033|93855035|93855037|93855040|93855042|93855045|93855047|93855050|93855053|93855056|93855060|93855063|93855067|93855071|93855075|93855080|93855085|93855090|93855095|93855100|93855106|93855112|93855118|93855125|93855132|93855140|93856033|93856035|93856037|93856040|93856042|93856045|93856047|93856050|93856053|93856056|93856060|93856063|93856067|93856071|93856075|93856080|93856085|93856090|93856095|93856100|93856106|93856112|93856118|93856125|93856132|93856140|9386-000000-000000|93862050|93862053|93862056|93862060|93862063|93862067|93862071|93862075|93862080|93862085|93862090|93862095|93862100|93862106|93862112|93862118|93862125|93862132|93862140|93862150|93862160|93862170|93862180|93862190|93862200|93862212|93862224|93862236|93862250|93862265|93862280|93862300|93862315|93862335|93862355|93863050|93863053|93863056|93863060|93863063|93863067|93863071|93863075|93863080|93863085|93863090|93863095|93863100|93863106|93863112|93863118|93863125|93863132|93863140|93863150|93863160|93863170|93863180|93863190|93863200|93863212|93863224|93863236|93863250|93863265|93863280|93863300|93863315|93863335|93863355|938635584|938638106|93864050|93864056|93864060|93864063|93864067|938640685|93864071|93864075|93864080|93864085|93864090|93864095|93864100|93864106|93864112|93864118|93864125|93864132|93864140|93864150|93864160|93864170|93864180|93864190|93864200|93864212|93864224|93864236|93864250|93864265|93864280|93864300|93864315|93864335|93864355|93865050|93865053|93865056|93865060|93865063|93865067|93865071|93865075|93865080|93865085|93865090|93865095|93865100|93865106|93865112|93865118|93865125|93865132|93865140|93865150|93865160|93865170|93865180|93865190|93865200|93865212|93865224|93865236|93865250|93865265|93865280|93865300|93865315|93865335|93865355|93866056|93866060|93866063|93866067|93866071|93866075|93866080|93866085|93866090|93866095|93866100|93866106|93866112|93866118|93866125|93866132|93866140|93866150|93866160|93866170|93866180|93866190|93866200|93866212|93866224|93866236|93866250|93866265|93866280|93866300|93866315|93866335|93866355|93872100|93872106|93872112|93872118|93872125|93872132|93872140|93872150|93872160|93872170|93872180|93872190|93872200|93872212|93872224|93872236|93872250|93872265|93872280|93872300|93872315|93872335|93872355|93872375|93872400|93872425|93872450|93872475|93872560|93873100|93873106|93873112|93873118|93873125|93873132|93873140|93873150|93873160|93873170|93873180|93873190|93873200|93873212|93873224|93873236|93873250|93873265|93873280|93873300|93873315|93873335|93873355|93873375|93873400|93873425|93873450|93873475|93873500|93873560|93873600|93874100|93874106|93874112|93874118|93874125|93874132|93874140|93874150|93874160|93874170|93874180|93874190|93874200|93874212|93874224|93874236|93874250|93874265|93874280|93874300|93874315|93874335|93874355|93874375|93874400|93874425|93874450|93874475|93874500|93874560|93874600|93875100|93875106|93875112|93875118|93875125|93875132|93875140|93875150|93875160|93875170|93875180|93875190|93875200|93875212|93875224|93875236|93875250|93875265|93875280|93875300|93875315|93875335|93875355|93875375|93875400|93875425|93875450|93875475|93875500|93875560|93875600|93876100|93876106|93876112|93876118|93876125|93876132|93876140|93876150|93876160|93876170|93876180|93876190|93876200|93876212|93876224|93876236|93876250|93876265|93876280|93876300|93876315|93876335|93876355|93876375|93876400|93876425|93876450|93876475|93876500|93876560|93876600|9388-110000-000001|93882025|93882026|93882028|93882030|93882031|93882033|93882035|93882037|93882040|93882042|93882045|93882047|93882050|93882053|93882056|93882060|93882063|93882067|93882071|93882075|93882080|93882085|93882090|93882095|93882100|93882106|93882112|93882118|93882125|93882132|93882140|93883025|93883026|93883028|93883030|93883031|93883033|93883035|93883037|93883040|93883042|93883045|93883047|93883050|93883053|93883056|938830560|93883060|938830600|93883063|938830630|93883067|93883071|93883075|93883080|93883085|93883090|93883095|93883100|93883106|93883112|93883118|93883125|93883132|93883140|93884025|93884026|93884028|93884030|93884031|93884033|93884035|93884037|93884040|93884042|93884045|93884047|93884050|93884053|93884056|93884060|93884063|93884067|93884071|938840710|93884075|93884080|93884085|93884090|93884095|93884100|93884106|93884112|93884118|93884125|93884132|93884140|93885028|93885030|93885031|93885033|93885035|93885037|93885040|93885042|93885045|93885047|93885050|93885053|93885056|93885060|93885063|93885067|93885071|93885075|93885080|93885085|93885090|93885095|93885100|93885106|93885112|93885118|93885125|93885132|93885140|93886030|93886031|93886033|93886035|93886037|93886040|93886042|93886045|93886047|93886050|93886053|93886056|93886060|93886063|93886067|93886071|93886075|93886080|93886085|93886090|93886095|93886100|93886106|93886112|93886118|93886125|93886132|93886140|93892050|93892053|93892056|93892060|93892063|93892067|93892071|93892075|93892080|93892085|938920850|93892090|93892095|93892100|93892106|93892112|93892118|93892125|93892132|93892140|93892150|93892160|93892170|93892180|93892190|93892200|93893050|93893053|93893056|93893060|93893063|93893067|93893071|938930710|93893075|93893080|93893085|93893090|93893095|93893100|93893106|93893112|93893118|93893125|93893132|93893140|93893150|93893160|93893170|93893180|93893190|93893200|93894050|93894053|93894056|93894060|93894063|93894067|93894071|93894075|93894080|93894085|93894090|93894095|93894100|93894106|93894112|93894118|93894125|93894132|93894140|93894150|93894160|93894170|93894180|93894190|93894200|93895050|93895053|93895056|93895060|93895063|93895067|93895071|93895075|93895080|93895085|93895090|93895095|93895100|93895106|93895112|93895118|93895125|93895132|93895140|93895150|93895160|93895170|93895180|93895190|93895200|93896050|93896053|93896056|93896060|93896063|93896067|93896071|93896075|93896080|93896085|93896090|93896095|93896100|93896106|93896112|93896118|93896125|93896132|93896140|93896150|93896160|93896170|93896180|93896190|93896200|94120250|94120265|94120280|94120300|94120315|94120335|94120355|94120375|94120400|94120425|94120450|94120475|941204750|94120500|94120530|94120560|94120600|94120630|941206300|94120670|941206700|94120710|94120750|94120800|941208000|94120850|94120900|94120950|94121000|94121060|94121120|94121180|94121250|94121320|94121400|94121500|94130005|94140450|94140470|94140490|94140500|94140510|94140530|94140540|94140550|94140560|94140570|94140580|94140590|94140600|94140610|94140630|94140650|94140660|94140670|94140680|94140690|94140710|94140730|94140740|94140750|94140780|94140790|94140800|94140810|94140840|94140850|94140860|94140880|94140900|94140930|94140950|94140960|94140990|94141000|94141030|94141060|94141080|94141120|94141150|94141160|94141180|94141230|94141250|94141320|94141400|94141500|94141600|94141700|94141800|94141900|94142000|94200000|942010800|942010850|942010900|942010950|942011000|942011060|942011120|942011150|942011180|942011250|942011282|942011320|942011350|942011400|942011450|942011500|942011532|942011550|942011600|942011650|942011700|942011750|942011800|942011832|942011850|942011900|942011950|942011982|942012000|942012032|942012057|942012120|942012182|942012240|942012282|942012300|942012360|942012432|942012482|942012500|942012532|942012582|942012607|942012650|942012682|942012732|942012782|942012800|942013000|9421-000000-000000|942212000|942212120|942212240|942212360|942212500|942212650|942212800|942213000|9516-000000-000000|95161000|95161060|95161120|95161180|95161250|95161320|95161400|95161500|95161600|95161700|95161800|95161900|95162000|95500250|95500280|95500315|95500335|95500355|95500375|95500400|95500425|95500475|95500500|95500560|95500600|95500630|95510530|95510600|9643-000000-000000|98000002|98000010|98000011|98000012|98000015|98000017|98000031|98000035|98000040|98000055|98000064|98000065|98000067|98000068|98000082|98000083|98000084|98000085|98000086|98000087|98000088|98000089|98000090|98000093|98000094|98000095|98000096|98000111|98000112|98000113|98000114|98000115|98000116|98000117|98000118|98000120|98000122|98000123|98000124|98000125|98000131|98000132|98000133|98000149|98000150|98000153|98000154|98000155|98000163|98000164|98000165|98000166|98000171|98000180|98000207|98000211|98000214|98000215|98000216|98000217|98000218|98000219|98000235|98000237|98000258|98000275|98000326|98000360|98000361|98000367|98000368|98000369|98000378|98000400|98000423|98000424|98000426|98000427|98000428|98000429|98000430|98000436|98000437|98000438|98000439|98000441|98000442|98000443|98000444|98000445|98000463|98000464|98000477|98000483|98000489|98000513|98000522|98000542|98000543|98000546|98000562|98000601|98000610|98000613|98000616|98000628|98000645|98000646|98000647|98000649|980006495|98000650|98000652|98000653|98000654|98000658|98000661|98000663|98000664|98000665|98000670|98000683|98000685|98000689|98000691|98000695|98000696|98000699|98000700|98000701|98000704|98000735|98000736|98000755|98000756|98000757|98000758|98000766|98000767|98000794|98000813|98000893|98000894|98000895|98000904|98000916|9804-000000-000000|98040004|98040025|98040026|98040027|98040028|98040029|98040044|98040053|98040057|98040058|98040059|98040060|98040062|98040063|98040070|98040071|98040072|98040073|98040074|98040075|98040076|98040078|98040079|98040081|98040092|98040127|98040144|98040162|98040179|98040220|98040221|98040248|98040249|98040253|98040284|98040291|98040293|98040305|98040306|98040307|98040308|98040313|98040314|98040323|98040325|98040328|98040329|98040331|98040332|98040333|98040337|98040339|98040348|98040358|98040366|98040376|98040492|98040493|98040494|98040495|98040500|98040501|98040530|98040547|98040569|98040584|98040602|98040603|98040611|98040615|98040619|98040622|98040633|98040651|98040674|98040677|98040678|98040680|98040686|98040688|98040702|98040706|98040708|98040709|98040710|98040713|98040716|98040717|98040721|98040725|98040729|98040734|98040759|98040762|98040768|98040773|98040775|98040776|98040778|98040779|98040780|98040781|98040782|98040783|98040784|98040789|98040790|98040791|98040797|98040798|98040799|98040803|98040806|98040817|98040818|98040847|98040859|98040864|98040880|98040881|98040887|98330434|98330435|98330662|98330730]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/posters/npi-mxg-5k-poster-us-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Npi MXG 5k Poster]]></title>
+      <title><![CDATA[MXG 5K Poster]]></title>
       <gc_content_type><![CDATA[Posters]]></gc_content_type>
       <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
       <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
@@ -1212,6 +1387,7 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/design-power-tpu-sell-sheet-us-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
       <title><![CDATA[Design Power TPU Sell Sheet]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
@@ -1240,14 +1416,16 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/e-belt-sell-sheet.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
       <title><![CDATA[E Belt Sell Sheet]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
       <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/e-belt-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
-      <gc_inferred><![CDATA[product_family]]></gc_inferred>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
@@ -1324,12 +1502,16 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/gates-ptr-motorist-rebates-Info-sheet-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
       <title><![CDATA[Gates Ptr Motorist Rebates Info Sheet]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/gates-ptr-motorist-rebates-Info-sheet-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
@@ -1350,12 +1532,16 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/intralogistics-brochure.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Intralogistics Brochure]]></title>
+      <title><![CDATA[Global English Intralogistics Brochure]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/intralogistics-brochure.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
@@ -1375,22 +1561,30 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/lrb-77-sellsheet-letter-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[LRB 77 Sellsheet]]></title>
+      <title><![CDATA[LRB-77 Live Roller Drive Belt Intralogistics Belt Solutions]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/lrb-77-sellsheet-letter-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/lrb45-live-roller-sell-sheet-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Lrb45 Live Roller Sell Sheet]]></title>
+      <title><![CDATA[TPU LRB-45 Live Roller Drive Belt Sell Sheet]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/lrb45-live-roller-sell-sheet-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
@@ -1409,8 +1603,9 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/mxt-xtp-cover-global-sell-sheet-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[MXT Xtp Cover Global Sell Sheet]]></title>
+      <title><![CDATA[MEGASYS™ MXT™ HYDRAULIC HOSE WITH STANDARD AND XTRATUFF™ PLUS COVERS]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
       <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
       <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
@@ -1422,8 +1617,9 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/npi-mxg-5k-sell-sheet-us-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Npi MXG 5k Sell Sheet]]></title>
+      <title><![CDATA[MXG 5K Sell Sheet]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
       <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
       <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
@@ -1466,6 +1662,7 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/poly-chain-qp4-data-center-infrastructure-sellsheet-na-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
       <title><![CDATA[Poly Chain Qp4 Data Center Infrastructure Sellsheet]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
@@ -1476,16 +1673,21 @@
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/poly-chain-qp4-data-center-infrastructure-sellsheet-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
       <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
+      <gc_related_products><![CDATA[9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/posiclean-sell-sheet.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Posiclean Sell Sheet]]></title>
+      <title><![CDATA[PosiClean Sell Sheet]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/posiclean-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
@@ -1505,6 +1707,7 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/powergrip-gt4-belt-sell-sheet.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
       <title><![CDATA[Powergrip Gt4 Belt Sell Sheet]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
@@ -1533,34 +1736,46 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/smart-kit-sell-sheet-a4-gb-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Smart Kit Sell Sheet]]></title>
+      <title><![CDATA[Smart Kit Sell Kit]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_region><![CDATA[Europe]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/smart-kit-sell-sheet-a4-gb-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/thermal-pro-sell-sheet.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Thermal Pro Sell Sheet]]></title>
+      <title><![CDATA[NA-Thermal-Pro-NA-Sell-Sheet]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission|Fluid Power]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/thermal-pro-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/thermalcool-data-centers-pumps-sell-sheet-letter-na-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Thermalcool Data Centers Pumps Sell Sheet]]></title>
+      <title><![CDATA[ThermalCool Data Center Pumps Sell Sheet]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Fluid Power]]></gc_product_family>
       <gc_region><![CDATA[North America]]></gc_region>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/thermalcool-data-centers-pumps-sell-sheet-letter-na-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
@@ -1579,8 +1794,9 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/timing-belts-and-kits.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Timing Belts and Kits]]></title>
+      <title><![CDATA[Timing Belts and Kits Sell Sheet]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
       <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
       <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
@@ -1633,18 +1849,23 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/sell-sheet/wrat10-roll-stock-sell-sheet.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Wrat10 Roll Stock Sell Sheet]]></title>
+      <title><![CDATA[Gates TPU Synchro-Power WRAT10 Sell Sheet]]></title>
       <gc_content_type><![CDATA[Brochure Sell-Sheet]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sell-sheet/wrat10-roll-stock-sell-sheet.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market|product_family]]></gc_inferred>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/sustainability/gates-2018-sustainability-report.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Gates 2018 Sustainability Report]]></title>
+      <title><![CDATA[2018 Sustainability Report]]></title>
       <gc_content_type><![CDATA[Sustainability]]></gc_content_type>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
@@ -1653,8 +1874,9 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/sustainability/gates-2019-sustainability-report.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Gates 2019 Sustainability Report]]></title>
+      <title><![CDATA[2019 Sustainability Report]]></title>
       <gc_content_type><![CDATA[Sustainability]]></gc_content_type>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
@@ -1663,8 +1885,9 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/sustainability/gates-2020-sustainability-report.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Gates 2020 Sustainability Report]]></title>
+      <title><![CDATA[2020 Sustainability Report]]></title>
       <gc_content_type><![CDATA[Sustainability]]></gc_content_type>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
@@ -1673,8 +1896,9 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/sustainability/gates-2021-sustainability-report.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Gates 2021 Sustainability Report]]></title>
+      <title><![CDATA[2021 Gates Sustainability Report]]></title>
       <gc_content_type><![CDATA[Sustainability]]></gc_content_type>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
@@ -1683,18 +1907,23 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/sustainability/gates-2022-sustainability-report.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Gates 2022 Sustainability Report]]></title>
+      <title><![CDATA[2022 Sustainability Report Gates]]></title>
       <gc_content_type><![CDATA[Sustainability]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sustainability/gates-2022-sustainability-report.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_inferred><![CDATA[market]]></gc_inferred>
+      <gc_related_products><![CDATA[7705-000000-000000|9255-110000-000002|9255-110000-000003]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/sustainability/gates-2023-sustainability-report.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Gates 2023 Sustainability Report]]></title>
+      <title><![CDATA[2024 Sustainabilty Report]]></title>
       <gc_content_type><![CDATA[Sustainability]]></gc_content_type>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
@@ -1703,8 +1932,9 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/sustainability/gates-2025-sustainability-report-en.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Gates 2025 Sustainability Report]]></title>
+      <title><![CDATA[Gates Sustainability Report 2025]]></title>
       <gc_content_type><![CDATA[Sustainability]]></gc_content_type>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
@@ -1713,12 +1943,14 @@
   </url>
   <url>
     <loc>https://www.gates.com/content/dam/documents-library/sustainability/gl-sustainability-report-2024-letter-en-final.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <coveo:metadata>
-      <title><![CDATA[Gl Sustainability Report 2024 Letter En Final]]></title>
+      <title><![CDATA[Gates Sustainability Report 2024]]></title>
       <gc_content_type><![CDATA[Sustainability]]></gc_content_type>
       <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
       <gc_visibility><![CDATA[public]]></gc_visibility>
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/sustainability/gl-sustainability-report-2024-letter-en-final.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+      <gc_related_products><![CDATA[9255-110000-000003|9643-000000-000000]]></gc_related_products>
     </coveo:metadata>
   </url>
   <url>
