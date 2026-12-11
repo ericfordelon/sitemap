@@ -2048,4 +2048,29 @@
       <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/legal/iso-certificates/iso-50001.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
     </coveo:metadata>
   </url>
+  <url>
+    <loc>https://www.gates.com/content/dam/documents-library/operating-manuals/preventive-maintenance-manual-en.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Gates Industrial Power Transmission Preventive Maintenance & Safety Manual]]></title>
+      <gc_content_type><![CDATA[Operating Manuals]]></gc_content_type>
+      <gc_market><![CDATA[Industrial & Off-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gates.com/content/dam/documents-library/operating-manuals/preventive-maintenance-manual-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
+  <url>
+    <loc>https://www.gatestechzone.com/content/dam/documents-library/operating-manuals/abds-troubleshooting-guide-gb-en.pdf</loc>
+    <coveo:metadata>
+      <title><![CDATA[Accessory Belt Drive System (ABDS) Troubleshooting Guide]]></title>
+      <gc_content_type><![CDATA[Troubleshooting Guide]]></gc_content_type>
+      <gc_market><![CDATA[Automotive & On-Highway]]></gc_market>
+      <gc_product_family><![CDATA[Power Transmission]]></gc_product_family>
+      <gc_region><![CDATA[Europe]]></gc_region>
+      <gc_sites><![CDATA[gatescom|gatesconnect]]></gc_sites>
+      <gc_visibility><![CDATA[public]]></gc_visibility>
+      <gc_thumbnail><![CDATA[https://www.gatestechzone.com/content/dam/documents-library/operating-manuals/abds-troubleshooting-guide-gb-en.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png]]></gc_thumbnail>
+    </coveo:metadata>
+  </url>
 </urlset>
